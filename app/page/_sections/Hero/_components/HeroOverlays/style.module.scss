@@ -1,0 +1,32 @@
+@reference "tailwindcss";
+
+.overlay_section {
+    @apply absolute
+        inset-0
+        z-10
+        flex
+        flex-col
+        justify-end
+        overflow-hidden;
+}
+
+.bottom_bar {
+    @apply pl-5
+        text-white;
+
+    &__title_container {
+        @apply flex
+            flex-col
+            gap-1;
+    }
+
+    &__title {
+        @apply text-8xl
+            leading-32;
+    }
+
+    &__upper_subtitle {
+        @apply text-3xl
+            leading-8;
+    }
+}

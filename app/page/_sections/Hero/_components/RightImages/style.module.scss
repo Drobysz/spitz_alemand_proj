@@ -1,0 +1,12 @@
+@reference "tailwindcss";
+
+.right_images_container {
+    @apply absolute
+        flex
+        flex-col
+        gap-2
+        top-30;
+
+    width: 24%;
+    height: 72%;
+}
