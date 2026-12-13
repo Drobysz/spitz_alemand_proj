@@ -1,0 +1,10 @@
+@reference "tailwindcss";
+@reference "../../../../globals.css";
+
+.nav_el {
+    @apply hover:text-brand
+        duration-300
+        transition-colors
+        text-[11px]
+        uppercase;
+}

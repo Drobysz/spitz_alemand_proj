@@ -1,0 +1,25 @@
+@reference "tailwindcss";
+@reference "../../globals.css";
+
+.header {
+    @apply flex items-center
+        justify-between
+        px-5 py-4
+        my-2
+        sticky
+        top-2
+        gap-8 z-50 
+        rounded-xl 
+        mx-auto;
+}
+
+.centralize {
+    @apply absolute
+        -translate-1/2
+        top-1/2 
+        left-1/2;
+}
+
+.nav {
+    @apply flex gap-8;
+}
