@@ -1,0 +1,21 @@
+@reference "tailwindcss";
+
+.words_bar {
+    @apply flex gap-2
+        flex-wrap;
+}
+
+.word {
+    @apply inline-block
+        duration-800
+        transition-[translate,opacity]
+        ease-[cubic-bezier(0.16,1,0.3,1)];
+}
+
+.initial {
+    @apply translate-y-[250%];
+}
+
+.animate {
+    @apply translate-0;
+}
