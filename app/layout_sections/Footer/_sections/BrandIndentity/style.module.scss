@@ -1,0 +1,31 @@
+@reference "tailwindcss";
+
+.brand_sect {
+    @apply flex flex-col
+        gap-0.5
+        pb-8
+        border-b
+        border-b-zinc-400;
+}
+
+.brand_title_bar {
+    @apply flex gap-3
+        shrink-0;
+}
+
+.brand_title {
+    @apply text-3xl
+        leading-15;
+}
+
+.italic {
+    @apply italic;
+}
+
+.subtitle {
+    @apply text-xs
+        text-zinc-500
+        uppercase
+        gap-1!
+        leading-3.5;
+}

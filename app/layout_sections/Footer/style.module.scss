@@ -1,0 +1,6 @@
+@reference "tailwindcss";
+
+.footer {
+    @apply rounded-t-xl
+        px-8 py-10;
+}
