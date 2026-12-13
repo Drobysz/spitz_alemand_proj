@@ -1,0 +1,14 @@
+@reference "tailwindcss";
+
+.scrollTopBtn {
+    @apply fixed bottom-4 right-4 
+        transition-transform
+        duration-300 hover:scale-105
+        ease-in-out active:scale-97 px-3
+        py-2 rounded-xl z-20 bg-zinc-500/30
+        backdrop-blur-xl;
+    min-height: 0;
+    transition: 
+        transform 0.3s ease-in-out
+        opacity 0.2s ease-in-out;
+}

@@ -1,26 +1,64 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cursor-default: url('/cursor/mouse.png') 0 0, auto;
+  --cursor-pointer: url('/cursor/pointer.png') 0 0, pointer;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+main,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+/* Cursor customisation */
+html,
+body {
+  cursor: var(--cursor-default);
+}
+
+a,
+button,
+[role="button"],
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+.cursor-pointer {
+  cursor: var(--cursor-pointer) !important;
+}
+
+html.is-switcher-hovered,
+html.is-switcher-hovered * {
+  cursor: var(--cursor-pointer) !important;
+}
+
+@theme{
+  /* palette of the shades of gray */
+  --color-gray-50:  #FBFBFB;
+  --color-gray-100: #F7F7F8;
+  --color-gray-200: #F1F3F4;
+  --color-gray-300: #E4E7EA;
+  --color-gray-400: #B8BFC7;
+  --color-gray-500: #9AA3AE;
+  --color-gray-600: #76808B;
+  --color-gray-700: #5C6470;
+  --color-gray-800: #3F454F;
+  --color-gray-900: #24272D;
+  --color-brand: #ec7bbb;
+  --color-brand-dark: #1c1c1c;
+
+  /* palette of the shades of sand */
+  --color-primary-100: #F1EDE2;
+  --color-primary-100: #E5DEC9;
+  --color-primary-200: #D9D0B1;
+  --color-primary-300: #CEC198;
+  --color-primary-400: #C2B280;
+  --color-primary-500: #AB9D70;
+  --color-primary-600: #958861;
+  --color-primary-700: #7E7351;
+  --color-primary-800: #504932;
+  --color-primary-900: #3A3423;
+
+  /* custom colors */
+  --color-star:   #FFCB29;
 }
