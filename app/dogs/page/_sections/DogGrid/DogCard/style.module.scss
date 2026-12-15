@@ -1,0 +1,31 @@
+@reference "tailwindcss";
+
+.dog_card {
+    @apply flex
+        flex-col
+        gap-4;
+
+    &__info_container {
+        @apply flex
+            flex-col
+            gap-1; 
+    }
+
+    &__name {
+        @apply text-lg;
+
+        transition: color 0.15s ease-out;
+    }
+
+    &__specs {
+        @apply flex 
+            items-center
+            gap-2;
+    }
+
+    &__subtitle {
+        @apply text-zinc-600
+            text-lg;
+    }
+}
+

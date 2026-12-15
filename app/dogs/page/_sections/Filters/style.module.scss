@@ -1,0 +1,38 @@
+@reference "tailwindcss";
+@reference "../../../../globals.css";
+
+.filters_section {
+    @apply flex
+        gap-8
+        px-3;
+}
+
+.title {
+    @apply text-2xl;
+}
+
+.filter {
+    @apply flex
+        gap-2
+        w-fit
+        rounded-2xl
+        bg-white;
+}
+
+.filter_option {
+    @apply cursor-pointer
+        rounded-full
+        px-2 py-1;
+
+    &:hover {
+        @apply text-brand;
+    }
+
+    &__accented {
+        @apply text-brand 
+            bg-brand/30 
+            pointer-events-none;
+    }
+
+    transition: color 0.2s ease-out;;
+}
