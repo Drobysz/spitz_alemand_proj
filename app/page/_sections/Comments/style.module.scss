@@ -1,0 +1,64 @@
+@reference "tailwindcss";
+
+.review_section {
+    @apply flex
+        items-center
+        justify-center
+        gap-10
+        py-15
+        px-6;
+}
+
+.inner_content {
+    @apply flex
+        flex-col
+        max-w-180
+        w-full
+        shrink-0;
+}
+
+.reviews_list {
+    @apply flex
+        flex-col
+        gap-3;
+}
+
+.review_card {
+    @apply bg-white
+        rounded-2xl
+        p-4
+        flex
+        flex-col
+        gap-6;
+}
+
+.title {
+    @apply text-4xl
+        leading-18
+        pl-3;
+}
+
+.comment {
+    @apply uppercase
+        text-sm
+        text-zinc-600;
+}
+
+.commentator_container {
+    @apply border-t
+        border-t-zinc-300
+        pt-3
+        flex
+        gap-4
+        justify-between
+        items-center;
+
+    &__title {
+        @apply text-xl
+            font-bold;
+    }
+
+    &__date {
+        @apply text-lg;
+    }
+}
