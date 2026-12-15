@@ -1,0 +1,45 @@
+@reference "tailwindcss";
+
+.puppies_section {
+    @apply pt-20 pb-5;
+}
+
+.puppies_container {
+    @apply h-screen 
+        rounded-2xl 
+        flex 
+        justify-center 
+        items-center;
+}
+
+.centralize {
+    @apply h-full w-full 
+        flex 
+        justify-center 
+        items-center
+        z-10;
+}
+
+.container {
+    @apply flex 
+        flex-col
+        justify-center 
+        items-center
+        gap-3 
+        z-10;
+}
+
+.title {
+    @apply text-5xl
+        text-white
+        max-w-180
+        text-center
+        leading-18;
+}
+
+.lead_paragraph {
+    @apply text-4xl
+        max-w-[80%]
+        pt-5
+        leading-14;
+}
