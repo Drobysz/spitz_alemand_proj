@@ -26,7 +26,8 @@ export const BottomBar = ({
             <div className={s.bottomBar__inner_content}>
                 <Link
                     className={s.bottomBar__inner_container}
-                    href="/contact"
+                    href="https://wa.me/33641005330"
+                    target="_blank"
                 >
                     <h3 className={s.bottomBar__title}>
                         Contacter l’élevage
