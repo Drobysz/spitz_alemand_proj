@@ -1,0 +1,105 @@
+@reference "../globals.css";
+
+.page {
+    @apply mx-auto
+           max-w-5xl
+           py-12
+           text-brand-dark;
+}
+
+.title {
+    @apply mb-10
+           text-center
+           text-[clamp(2rem,7vw,5rem)]
+           leading-normal
+           tracking-tight;
+}
+
+.title_dot {
+    @apply text-brand;
+}
+
+.article {
+    @apply rounded-3xl
+           bg-white
+           px-5
+           leading-relaxed;
+}
+
+.section {
+    @apply py-8;
+}
+
+.section_title {
+    @apply mb-5
+           flex
+           items-baseline
+           gap-4
+           text-lg
+           leading-relaxed;
+}
+
+.section_number {
+    @apply text-lg
+           text-brand;
+}
+
+.mediation_intro {
+    @apply mb-3;
+}
+
+.details {
+    @apply divide-y
+           divide-gray-300;
+}
+
+.field {
+    @apply grid
+           gap-1
+           py-3;
+}
+
+.label {
+    @apply text-gray-700;
+}
+
+.value {
+    @apply font-semibold
+           wrap-anywhere;
+}
+
+.link {
+    @apply underline
+           decoration-brand
+           decoration-2
+           underline-offset-4;
+}
+
+@media (min-width: 40rem) {
+    .field {
+        @apply grid-cols-[40%_1fr]
+               gap-6;
+    }
+}
+
+@media (min-width: 48rem) {
+    .page {
+        @apply py-24;
+    }
+
+    .title {
+        @apply mb-16;
+    }
+
+    .article {
+        @apply px-14;
+    }
+
+    .section {
+        @apply py-12;
+    }
+
+    .section_title {
+        @apply text-2xl;
+    }
+}

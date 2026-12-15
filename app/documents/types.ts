@@ -1,0 +1,1 @@
+export type Field = [label: string, value: string | undefined, mode?: "optional" | "email" | "phone" | "url"];
