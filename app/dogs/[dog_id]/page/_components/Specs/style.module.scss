@@ -1,0 +1,24 @@
+@reference "tailwindcss";
+@reference "../../../../../globals.css";
+
+.profile_specs_list {
+    @apply flex
+        flex-col;
+}
+
+.profile_el {
+    @apply grid
+        grid-cols-2
+        border-t
+        border-t-zinc-500
+        py-4;
+
+    &__spec {
+        @apply text-2xl;
+    }
+
+    &__value {
+        @apply text-xl
+        text-zinc-600; 
+    }
+}
