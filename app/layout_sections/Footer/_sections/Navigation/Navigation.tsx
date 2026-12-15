@@ -1,4 +1,5 @@
 import { UnderlinedInnerLink } from "@/components/animations/UnderlinedLink/UnderlinedInnerLink";
+import { CurrentYear } from "@/components/CurrentYear/CurrentYear";
 import s from "./style.module.scss";
 import { raleway_regular } from "@/fonts/fonts";
 import { cn } from "@/helpers";
@@ -6,9 +7,6 @@ import footerNavigation from "./libs";
 import { UnderlinedLink } from "@/components/animations/UnderlinedLink/UnderlinedLink";
 
 export const Navigation = ()=> {
-    const date = new Date;
-	const year = date.getFullYear();
-
     return (
         <section
             className={cn(
@@ -19,10 +17,10 @@ export const Navigation = ()=> {
             <div className={s.copyright}>
                 <p>
                     <span className="text-sm pr-1">
-                        {`© ${year}`}
+                        © <CurrentYear />
                     </span>
                     <span>
-                        DFM. All rights reserved.
+                        DFM. Tous droits réservés.
                     </span>
                 </p>
 
