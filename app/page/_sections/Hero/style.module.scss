@@ -1,12 +1,12 @@
 @reference "tailwindcss";
 
 .tunnel {
-    @apply h-[220vh];
+    @apply h-[220dvh];
 }
 
 .cabin {
     @apply sticky 
-        top-16 h-[90vh]
+        top-16 h-[90dvh]
         overflow-hidden
         flex
         justify-center

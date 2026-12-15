@@ -32,7 +32,7 @@ export const RightImages = ({
             <motion.img
                 src="/spitzs/elizabeth-smirnova-T3yAK_PKqe4-unsplash.jpg"
                 style={{ x: leftXOne, y: topY }}
-                className="h-40 max-w-80 object-cover rounded-2xl"
+                className="h-40 object-cover rounded-2xl"
                 alt=""
             />
 
