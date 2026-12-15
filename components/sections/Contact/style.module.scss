@@ -1,0 +1,19 @@
+@reference "tailwindcss";
+
+.tunnel {
+    @apply h-[220dvh];
+}
+
+.cabin {
+    @apply h-[95dvh]
+        w-full
+        top-[5dvh]
+        sticky;
+    
+    &__poster {
+        @apply absolute
+            inset-0
+            object-cover
+            w-full;
+    }
+}
