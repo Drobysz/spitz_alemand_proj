@@ -38,7 +38,7 @@ export const Specs = ({
                             s.profile_el__value,
                             raleway_regular.className
                         )}>
-                            {isBoolean ? booleanAnswer(value) : value}
+                            {key === "sex" ? (value === "female" ? "Femelle" : "Mâle") : isBoolean ? booleanAnswer(value) : value}
                         </span>
                     </li>
                 )

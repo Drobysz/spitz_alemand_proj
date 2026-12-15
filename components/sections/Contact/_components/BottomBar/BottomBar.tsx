@@ -26,10 +26,10 @@ export const BottomBar = ({
             <div className={s.bottomBar__inner_content}>
                 <Link
                     className={s.bottomBar__inner_container}
-                    href="/wa.me/0663620395"
+                    href="/contact"
                 >
                     <h3 className={s.bottomBar__title}>
-                        Parler avec Elena
+                        Contacter l’élevage
                     </h3>
 
                     <div className="flex justify-between items-center">
@@ -56,10 +56,10 @@ export const BottomBar = ({
                         s.bottomBar__accented_container,
                         "bg-brand"
                     )}
-                    href="/puppies"
+                    href="/dogs?category=Chiots"
                 >
                     <h3 className={s.bottomBar__title}>
-                        Familiarisez-vous avec nos chiots
+                        Découvrir nos chiots
                     </h3>
 
                     <div className="flex justify-between items-center pb-2">

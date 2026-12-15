@@ -5,7 +5,7 @@ import s from "./style.module.scss";
 import faqs from "@/json/faq.json";
 import { boldonse, raleway_regular } from "@/fonts/fonts";
 import cn from "classnames";
-import { AnimatePresence, motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { X } from "lucide-react";
 import { FaqCardInterface } from "./FAQ.interface";
 
@@ -24,60 +24,61 @@ const FaqCard = ({
                 s.faq_element,
                 !isChosen && "cursor-pointer hover:opacity-90"
             )}
-            onClick={()=> handleClick(faqId + 1)}
             onMouseEnter={()=> setHover(true)}
             onMouseLeave={()=> setHover(false)}
         >
-            <div className={s.faq_element__upper_part}>
-                <span className={cn(
-                    boldonse.className,
-                    s.faq_element__enum_tag,
-                )}>
-                    {faqId + 1}
-                </span>
-                <div className={s.faq_element__title_arrow_space}>
-                    <motion.h3 className={cn(
+            <h3>
+                <button
+                    type="button"
+                    className={cn(s.faq_element__upper_part, "w-full text-left")}
+                    aria-expanded={isChosen}
+                    aria-controls={`answer-${faqId}`}
+                    onClick={() => handleClick(isChosen ? 0 : faqId + 1)}
+                >
+                    <span className={cn(
                         boldonse.className,
-                        s.faq_element__title,
-                        { ["scale-103"]: hover && !isChosen }
+                        s.faq_element__enum_tag,
                     )}>
-                        {faqEl.question}
-                    </motion.h3>
-
-                    <div className={s.faq_element__arrow_wrap}>
-                        <X 
-                            className={cn(
-                                s.faq_element__arrow,
-                                (hover || isChosen) ? "rotate-0" : "rotate-45"
-                            )}
-                        />
-                    </div>
-                </div>
-            </div>
-
-            <AnimatePresence 
-                initial={false}
-            >
-                {isChosen &&
-                    <motion.div
-                        className="overflow-hidden"
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{
-                            ease: [0.76, 0, 0.24, 1],
-                            duration: 0.4
-                        }}
-                    >
-                        <p className={cn(
-                                raleway_regular.className,
-                                s.faq_element__desc
+                        {faqId + 1}
+                    </span>
+                    <span className={s.faq_element__title_arrow_space}>
+                        <motion.span className={cn(
+                            boldonse.className,
+                            s.faq_element__title,
+                            { ["scale-103"]: hover && !isChosen }
                         )}>
-                            {faqEl.response}
-                        </p>
-                    </motion.div>
-                }
-            </AnimatePresence>
+                            {faqEl.question}
+                        </motion.span>
+
+                        <span className={s.faq_element__arrow_wrap}>
+                            <X
+                                className={cn(
+                                    s.faq_element__arrow,
+                                    (hover || isChosen) ? "rotate-0" : "rotate-45"
+                                )}
+                            />
+                        </span>
+                    </span>
+                </button>
+            </h3>
+            <motion.div
+                id={`answer-${faqId}`}
+                aria-hidden={!isChosen}
+                className={cn("overflow-hidden", s.answer)}
+                initial={false}
+                animate={{ height: isChosen ? "auto" : 0, opacity: isChosen ? 1 : 0 }}
+                transition={{
+                    ease: [0.76, 0, 0.24, 1],
+                    duration: 0.4
+                }}
+            >
+                <p className={cn(
+                    raleway_regular.className,
+                    s.faq_element__desc
+                )}>
+                    {faqEl.response}
+                </p>
+            </motion.div>
         </li>
     )
 }

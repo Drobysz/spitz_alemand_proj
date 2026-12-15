@@ -9,7 +9,7 @@ const PAGES = [
 
 export const PagesNav = ()=> {
     return (
-        <nav>
+        <nav aria-label="Navigation principale">
             <ul className={s.nav}>
                 {PAGES.map(({href, label})=> 
                     <NavElement

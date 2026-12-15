@@ -98,3 +98,10 @@
             max-[530px]:pt-2;
     }
 }
+
+@media (scripting: none) {
+    .answer {
+        height: auto !important;
+        opacity: 1 !important;
+    }
+}

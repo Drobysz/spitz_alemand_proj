@@ -36,7 +36,7 @@ export const Navigation = ()=> {
                     href="/documents"
                     colorLine="dark"
                 >
-                    Mentions legales
+                    Mentions légales
                 </UnderlinedInnerLink>
             </div>
 
@@ -46,6 +46,7 @@ export const Navigation = ()=> {
                 {footerNavigation.map(({ category_list, category_title })=> 
                     <nav
                         key={category_title}
+                        aria-label={category_title}
                         className={s.nav_column}
                     >
                         <h3 className={s.nav_column__title}>

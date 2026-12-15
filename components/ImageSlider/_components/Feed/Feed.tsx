@@ -3,7 +3,7 @@
 import Image from "next/image";
 import s from "./style.module.scss";
 import { PanInfo, motion } from "framer-motion";
-import { Dispatch, SetStateAction, useEffect, useRef, WheelEvent } from "react";
+import { Dispatch, SetStateAction, useCallback, useEffect, useRef, WheelEvent } from "react";
 
 export const Feed = ({
     images,
@@ -11,6 +11,7 @@ export const Feed = ({
     setImgIdx,
     sizes,
     goodName,
+    eager = false,
 }: {
     images: string[];
     imgIdx: number;
@@ -19,11 +20,12 @@ export const Feed = ({
     sizes: string;
     /** Used to build descriptive alternative texts. */
     goodName?: string;
+    eager?: boolean;
 })=> {
     const containerRef = useRef<HTMLUListElement | null>(null);
     const itemsRef = useRef<Array<HTMLLIElement | null>>([]);
 
-    const scrollToCurrentImage = (behavior: ScrollBehavior = "smooth")=> {
+    const scrollToCurrentImage = useCallback((behavior: ScrollBehavior = "smooth")=> {
         const container = containerRef.current;
 		const el = itemsRef.current[imgIdx];
 
@@ -40,11 +42,11 @@ export const Feed = ({
 			behavior: behavior,
 			left: el.offsetLeft - container.offsetLeft
 		});
-    }
+    }, [imgIdx]);
 
     useEffect(()=> {
         scrollToCurrentImage("smooth");
-    }, [imgIdx])
+    }, [scrollToCurrentImage]);
 
     useEffect(() => {
         const container = containerRef.current;
@@ -75,7 +77,7 @@ export const Feed = ({
             observer.disconnect();
         }
 
-	});
+    }, [scrollToCurrentImage]);
 
     const SWIPE_DISTANCE = 50;
     const SWIPE_VELOCITY = 500;
@@ -97,9 +99,9 @@ export const Feed = ({
     };
 
     const handleWheel = (e: WheelEvent<HTMLUListElement>) => {
-        if (wheelLockedRef.current) return;
+        if (wheelLockedRef.current || !e.deltaX) return;
 
-        const delta = Math.abs(e.deltaX) > 0 ? e.deltaX : e.deltaY;
+        wheelDeltaRef.current += e.deltaX;
 
         if (wheelTimeoutRef.current) {
             clearTimeout(wheelTimeoutRef.current);
@@ -183,7 +185,8 @@ export const Feed = ({
                             src={img}
                             fill
                             sizes={sizes}
-                            alt={""}
+                            loading={eager && idx === 0 ? "eager" : "lazy"}
+                            alt={goodName ? `${goodName}, Spitz poméranien — vue ${idx + 1}` : ""}
                         />
                     }
                 </li>

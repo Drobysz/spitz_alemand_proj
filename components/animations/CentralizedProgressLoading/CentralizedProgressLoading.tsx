@@ -1,4 +1,4 @@
-import { CircularProgress } from "@mui/material"
+import { LoaderCircle } from "lucide-react";
 
 export const CentralizedProgressLoading = ()=> {
     return (
@@ -11,7 +11,7 @@ export const CentralizedProgressLoading = ()=> {
                 text-red-700
             "
         >
-            <CircularProgress
+            <LoaderCircle className="animate-spin" role="status" aria-label="Chargement"
                 size={30}
                 color="inherit"
             />

@@ -35,8 +35,10 @@ export const RaisingText = ({
                 amount: viewportAmount,
             }}
         >
+            <span className="sr-only">{children}</span>
             {words.map((w, idx) => 
                 <span
+                    aria-hidden="true"
                     key={idx}
                     className="overflow-hidden inline-block"
                 >

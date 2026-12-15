@@ -8,6 +8,7 @@ import {
 export const ContactView = ()=> {
     return (
         <div>
+            <h1 className="sr-only">Contacter l’élevage De la Fortune de Magie</h1>
             <BreederProfile />
             <ContactInfo 
                 className="pt-5"

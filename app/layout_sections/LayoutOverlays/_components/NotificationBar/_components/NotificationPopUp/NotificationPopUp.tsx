@@ -1,6 +1,6 @@
 "use client";
 
-import { NotificationStatus } from "@/app/[locale]/context/global.interface";
+import type { NotificationStatus } from "@/types/Notifications";
 import s from "./style.module.scss";
 import cn from "classnames";
 import {

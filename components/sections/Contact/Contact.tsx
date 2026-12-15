@@ -54,8 +54,8 @@ export const Contact = ({
                 <Image
                     className={s.cabin__poster}
                     src="/makeItYours.jpg"
-                    width={600}
-                    height={600}
+                    fill
+                    sizes="100vw"
                     alt=""
                 />
                 <Title 

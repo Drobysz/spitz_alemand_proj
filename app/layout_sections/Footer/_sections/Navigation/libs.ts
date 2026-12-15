@@ -1,3 +1,5 @@
+import { business } from "@/libs/business";
+
 const footerNavigation = [
     { 
         category_title: "menu", 
@@ -11,15 +13,13 @@ const footerNavigation = [
     { 
         category_title: "contact", 
         category_list: [
-            { title: "ferapontova@gmail.com", href: "mailto:example@mail.com", blank: true },
-            { title: "whatsapp", href: "https://wa.me/33641005330", blank: true },
+            { title: business.email, href: `mailto:${business.email}`, blank: true },
+            { title: "whatsapp", href: `https://wa.me/${business.phone}`, blank: true },
         ]
     },{ 
-        category_title: "réseaux sociaux", 
+        category_title: "annuaire",
         category_list: [
-            { title: "instagram", href: "#", blank: true },
-            { title: "facebook", href: "#", blank: true },
-            { title: "chiens de france", href: "https://www.chiens-de-france.com/", blank: true },
+            { title: "chiens de france", href: business.directory, blank: true },
         ]
     },
 ];

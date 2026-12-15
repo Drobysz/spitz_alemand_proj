@@ -12,13 +12,13 @@ export const Comments = ()=> {
             className={s.review_section}
         >
             <div className={s.inner_content}>
-                <RaisingText
+                <RaisingText as="h2"
                     className={cn(
                         s.title,
                         boldonse.className
                     )}
                 >
-                    Revues
+                    Avis
                 </RaisingText>
 
                 <ul 

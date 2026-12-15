@@ -33,7 +33,7 @@ export const CardStack = ()=> {
                         s.title,
                         boldonse.className
                     )}>
-                        Nos Spitzs Allemands
+                        Nos Spitz nains
                     </h2>
                 </div>
             </div>

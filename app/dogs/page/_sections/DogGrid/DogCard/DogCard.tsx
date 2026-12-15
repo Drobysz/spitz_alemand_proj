@@ -1,18 +1,17 @@
 "use client";
 
-import { Dog, Puppy } from "@/types/Dogs"
+import type { Pet } from "@/libs/animals";
 import s from "./style.module.scss";
 import { ImageSlider } from "@/components/ImageSlider/ImageSlider";
 import { cn } from "@/helpers";
 import { boldonse, raleway_regular } from "@/fonts/fonts";
+import Link from "next/link";
 import { useState } from "react";
 
 export const DogCard = ({
     dog,
-    dogType
 }: {
-    dog: Dog | Puppy;
-    dogType: "dog" | "puppy";
+    dog: Pick<Pet, "id" | "name" | "images" | "breed" | "birthDate">;
 })=> {
     const [hover, setHover] = useState(false);
 
@@ -24,6 +23,7 @@ export const DogCard = ({
         >
             <ImageSlider
                 goodId={dog.id}
+                goodName={dog.name}
                 images={dog.images}
                 isHrefActive
             />
@@ -34,7 +34,7 @@ export const DogCard = ({
                     hover && "text-brand",
                     boldonse.className
                 )}>
-                    {dog.name}
+                    <Link href={`/dogs/${dog.id}`}>{dog.name}</Link>
                 </h2>
 
                 <div className={s.dog_card__specs}>

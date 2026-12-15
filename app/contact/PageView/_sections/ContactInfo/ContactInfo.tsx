@@ -8,7 +8,9 @@ import Link from "next/link";
 import { GlobalContext } from "@/app/global_context/global.context";
 import { useContext } from "react";
 
-const PHONE_NUMBER = "33641005330";
+import { business } from "@/libs/business";
+
+const PHONE_NUMBER = business.phone;
 const WHATSAPP_LINK = `https://wa.me/${PHONE_NUMBER}`;
 
 export const ContactInfo = ({
@@ -22,7 +24,7 @@ export const ContactInfo = ({
         navigator.clipboard.writeText(PHONE_NUMBER);
         setNotification({
             status: "success",
-            text: "Ajouté au clipboard"
+            text: "Numéro copié"
         })
     }
 
@@ -41,6 +43,7 @@ export const ContactInfo = ({
             >
                 <button 
                     className={s.contact_copy}
+                    aria-label={`Copier le numéro +${PHONE_NUMBER}`}
                     onClick={copyNumber}
                 >
                     <Copy 

@@ -49,8 +49,10 @@ export const SplitText = <T extends Tag>({
                 amount: viewportAmount,
             }}
         >
+            <span className="sr-only">{children}</span>
             {words.map((w, wId)=> 
                 <span
+                    aria-hidden="true"
                     key={`${tagId}_w_${wId}`}
                     className={s.word}
                 >

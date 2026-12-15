@@ -1,17 +1,17 @@
-import type { Metadata } from "next";
+import { SEO } from "@/helpers/seo";
+import { pages } from "@/libs/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { boldonse, raleway_regular } from "@/fonts/fonts";
 import { cn } from "@/helpers";
 import { sections } from "./libs";
 import styles from "./style.module.scss";
 
-export const metadata: Metadata = {
-    title: "Mentions légales | Spitz allemand",
-    description: "Coordonnées de l’élevage, direction de la publication, hébergement du site et médiation de la consommation.",
-};
+export const metadata = SEO.page("documents");
 
 export default function DocumentPage() {
     return (
         <main className={cn(raleway_regular.className, styles.page)}>
+            <JsonLd data={SEO.graph(pages.documents)} />
             <h1 className={cn(boldonse.className, styles.title)}>
                 Mentions légales<span className={styles.title_dot}>.</span>
             </h1>

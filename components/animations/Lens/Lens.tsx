@@ -62,6 +62,7 @@ export const Lens: React.FC<LensProps> = ({
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.8 }}
             transition={{ duration: 0.3, ease: "easeOut" }}
+            aria-hidden="true"
             className="absolute inset-0 overflow-hidden"
             style={{
               maskImage: `radial-gradient(circle ${lensSize / 2}px at ${
@@ -93,6 +94,7 @@ export const Lens: React.FC<LensProps> = ({
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.8 }}
                 transition={{ duration: 0.3, ease: "easeOut" }}
+                aria-hidden="true"
                 className="absolute inset-0 overflow-hidden pointer-events-none"
                 style={{
                   maskImage: `radial-gradient(circle ${lensSize / 2}px at ${

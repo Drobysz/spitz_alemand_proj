@@ -4,7 +4,6 @@ import { ReactNode, useRef, useState } from "react";
 import { motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { cn } from "@/helpers";
 import { useWindowWidth } from "@/hooks";
-import s from "./style.module.scss";
 
 type Direction = "down" | "up";
 

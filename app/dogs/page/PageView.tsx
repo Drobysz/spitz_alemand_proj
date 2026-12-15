@@ -1,33 +1,26 @@
-"use client";
+import { Filters, DogGrid } from "./_sections";
+import type { Category, SubCategory } from "@/types/Filters";
 
-import { useSearchParams } from "next/navigation";
-import { 
-    Filters,
-    DogGrid,
-} from "./_sections";
-import { Category, SubCategory } from "@/types/Filters";
+export async function PageView({ searchParams }: Pick<PageProps<"/dogs">, "searchParams">) {
+    const { category, subcategory } = await searchParams;
+    const puppies = category === "Chiots";
+    // Preserve bookmarks created before the French spelling was corrected.
+    const female = subcategory === "Femelles" || subcategory === "Femalles";
+    return (
+        <Listing
+            category={puppies ? "Chiots" : "Chiens"}
+            subcategory={puppies ? null : female ? "Femelles" : "Mâles"}
+        />
+    );
+}
 
-export const PageView = ()=> {
-    const sp = useSearchParams();
-    
-    const сategory = (sp.get("category") ?? "Chiens") as Category;
-
-    const isChiens = сategory && сategory === "Chiens";
-    const subcategory = (sp.get("subcategory") || (isChiens ? "Mâles" : "")) as SubCategory;
-
+function Listing({ category, subcategory }: { category: Category; subcategory: SubCategory | null }) {
     return (
         <div className="flex justify-center pt-5">
             <div className="max-w-300 w-full flex flex-col gap-2.5 pb-20">
-                <Filters 
-                    category={сategory}
-                    subcategory={subcategory}
-                />
-
-                <DogGrid 
-                    category={сategory}
-                    subcategory={subcategory}
-                />
+                <Filters category={category} subcategory={subcategory} />
+                <DogGrid category={category} subcategory={subcategory} />
             </div>
         </div>
-    )
+    );
 }

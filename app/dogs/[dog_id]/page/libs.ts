@@ -1,19 +1,19 @@
 export const DOG_SPECS = [
     { title: "Race", key: "breed" },
-    { title: "Sex", key: "sex" },
-    { title: "Color", key: "color" },
-    { title: "Née le", key: "birthDate" },
+    { title: "Sexe", key: "sex" },
+    { title: "Robe", key: "color" },
+    { title: "Naissance", key: "birthDate" },
     { title: "Puce", key: "microchip" },
     { title: "LOF", key: "lofRegistered" },
-    { title: "Cotation", key: "registrationNumber" },
-    { title: "Adn", key: "dnaTested" },
+    { title: "N° d’enregistrement", key: "registrationNumber" },
+    { title: "ADN", key: "dnaTested" },
 ];
 
 export const PUPPY_SPECS = [
     { title: "Race", key: "breed" },
-    { title: "Sex", key: "sex" },
-    { title: "Née le", key: "birthDate" },
+    { title: "Sexe", key: "sex" },
+    { title: "Naissance", key: "birthDate" },
     { title: "Disponible à partir du", key: "availableFrom" },
     { title: "LOF", key: "lofRegistered" },
-    { title: "LOF code", key: "litterCode" },
+    { title: "Code de portée", key: "litterCode" },
 ];

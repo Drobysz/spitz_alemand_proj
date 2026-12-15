@@ -48,7 +48,7 @@ export const Switchers = ({
                     s.switcher_left,
                     imgIdx === 0 && s.switcher_blocked
                 )}
-                aria-label="previous"
+                aria-label="Photo précédente"
                 onClick={handleLeftClick}
                 animate={{
                     opacity: isVisible ? 1 : 0,
@@ -67,7 +67,7 @@ export const Switchers = ({
                     s.switcher_right,
                     imgIdx === lastIdx && s.switcher_blocked
                 )}
-                aria-label="next"
+                aria-label="Photo suivante"
                 onClick={handleRightClick}
                 animate={{
                     opacity: isVisible ? 1 : 0,

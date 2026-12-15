@@ -19,3 +19,6 @@
 .animate {
     @apply translate-0;
 }
+@media (scripting: none) {
+    .initial { translate: none; }
+}

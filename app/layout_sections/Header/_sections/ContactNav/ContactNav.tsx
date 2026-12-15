@@ -7,7 +7,7 @@ const PAGES = [
 
 export const ContactNav = ()=> {
     return (
-        <nav>
+        <nav aria-label="Informations">
             <ul className="flex gap-4">
                 {PAGES.map(({href, label})=> 
                     <NavElement

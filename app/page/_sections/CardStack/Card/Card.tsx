@@ -40,8 +40,8 @@ const Card = ({
             <Image
                 src={`/spitzs/${card.img}`}
                 className={s.card__poster}
-                width={600}
-                height={600}
+                fill
+                sizes="(max-width: 624px) 100vw, 600px"
                 alt=""
             />
 

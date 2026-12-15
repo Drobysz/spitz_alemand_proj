@@ -21,7 +21,7 @@ export const CardPagination = ({
     const isVisible = !isDesktop || hover;
 
     const handleClick = (
-            e: MouseEvent<HTMLLIElement>,
+            e: MouseEvent<HTMLButtonElement>,
             idx: number
         )=> {
             e.stopPropagation();
@@ -40,14 +40,18 @@ export const CardPagination = ({
             }}
         >
             {Array(qntty).fill(true).map((_, i)=> (
-                <li
-                    className={cn(
-                        imgIdx === i && s.active,
-                        s.point
-                    )}
-                    onClick={(e)=> handleClick(e, i)}
-                    key={`card-pag-${i}`}
-                />
+                <li key={i} className="flex">
+                    <button
+                        type="button"
+                        aria-label={`Afficher la photo ${i + 1}`}
+                        aria-pressed={imgIdx === i}
+                        className={cn(
+                            imgIdx === i && s.active,
+                            s.point
+                        )}
+                        onClick={(e)=> handleClick(e, i)}
+                    />
+                </li>
             ))}
         </motion.ul>
     )

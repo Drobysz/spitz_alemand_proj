@@ -1,7 +1,15 @@
+import { SEO } from "@/helpers/seo";
+import { pages } from "@/libs/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { ContactView } from "./PageView/PageView";
 
-export default function contactPage () {
+export const metadata = SEO.page("contact");
+
+export default function ContactPage() {
     return (
-        <ContactView />
-    )
+        <main>
+            <JsonLd data={SEO.graph(pages.contact)} />
+            <ContactView />
+        </main>
+    );
 }

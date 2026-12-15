@@ -1,10 +1,8 @@
-"use client";
-
 import { Category, SubCategory } from "@/types/Filters";
 import s from "./style.module.scss";
 import { cn } from "@/helpers";
 import { boldonse } from "@/fonts/fonts";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 const CATEGORIES = [
     "Chiens",
@@ -13,7 +11,7 @@ const CATEGORIES = [
 
 const SUBCATEGORIES = [
     "Mâles",
-    "Femalles"
+    "Femelles"
 ];
 
 export const Filters = ({
@@ -23,70 +21,48 @@ export const Filters = ({
     category?: Category;
     subcategory?: SubCategory | null;
 })=> {
-    const router = useRouter();
-
-    const handleCateforyClick = (newCategory: Category)=> {
-        const subcategoryUrl = newCategory === "Chiens" 
-            ? `&subcategory=${subcategory}` 
-            : "";
-
-        const url = encodeURI(
-            `/dogs?category=${newCategory}${subcategoryUrl}`
-        );
-        router.push(url);
-    };
-
-    const handleSubcategoryClick = (newSubcategory: SubCategory)=> {
-        if (category === "Chiots") return;
-
-        const url = `/dogs?category=${category}&subcategory=${newSubcategory}`;
-        router.push(url);
-    };  
-
     return (
-        <section
+        <nav aria-label="Filtrer les Spitz"
             className={cn(
                 s.filters_section,
                 boldonse.className
             )}
         >
-            <h1 className={cn(
-                s.title,
-            )}>
-                Filters:
-            </h1>
+            <span className={s.title}>Filtres</span>
 
             <div className={s.filter}>
                 {CATEGORIES.map((cat)=>
-                    <span
+                    <Link
                         key={cat}
                         className={cn(
                             (category === cat) && s.filter_option__accented,
                             s.filter_option,
                         )}
-                        onClick={()=> handleCateforyClick(cat as Category)}
+                        href={cat === "Chiots" ? "/dogs?category=Chiots" : "/dogs"}
+                        aria-current={category === cat ? "true" : undefined}
                     >
                         {cat}
-                    </span>
+                    </Link>
                 )}
             </div>
             
             {subcategory &&
                 <div className={s.filter}>
                     {SUBCATEGORIES.map((subcat)=>
-                        <span
+                        <Link
                             key={subcat}
                             className={cn(
                                 (subcategory === subcat) && s.filter_option__accented,
                                 s.filter_option
                             )}
-                            onClick={()=> handleSubcategoryClick(subcat as SubCategory)}
+                            href={`/dogs?category=Chiens&subcategory=${encodeURIComponent(subcat)}`}
+                            aria-current={subcategory === subcat ? "true" : undefined}
                         >
                             {subcat}
-                        </span>
+                        </Link>
                     )}
                 </div>
             }
-        </section>
+        </nav>
     )
 }

@@ -49,7 +49,7 @@ export const BrandIndentity = ()=> {
                         }
                     }}
                 >
-                    Spitzes allemands
+                    Spitz poméraniens
                 </motion.h2>
             </motion.div>
 
@@ -60,7 +60,7 @@ export const BrandIndentity = ()=> {
                 )}
                 as="p"
             >
-                Bienvenue sur notre site de Spitz allemand pomméranien
+                Élevage de Spitz nains dans le Doubs, près de Besançon
             </RaisingText>
         </section>
     )

@@ -1,7 +1,10 @@
 "use client";
 
 import { MotionValue, motion, useTransform } from "framer-motion"
+import Image from "next/image";
 import s from "./style.module.scss";
+
+const MotionImage = motion.create(Image);
 
 export const LeftImages = ({
     progress
@@ -28,18 +31,26 @@ export const LeftImages = ({
         <div
             className={s.left_images_container}
         >
-            <motion.img
+            <MotionImage
                 src="/spitzs/alexander-vilinskyy-eIXxy766rtw-unsplash.jpg"
+                alt=""
+                width={3468}
+                height={5212}
+                sizes="18vw"
+                fetchPriority="low"
                 className="h-50 object-cover rounded-2xl"
                 style={{ x: leftXOne, y: topY }}
-                alt=""
             />
 
-            <motion.img
+            <MotionImage
                 src="/spitzs/dmitrii-shirnin-GXNxf2jw_Rg-unsplash.jpg"
+                alt=""
+                width={4160}
+                height={6240}
+                sizes="18vw"
+                fetchPriority="low"
                 className="h-40 object-cover rounded-2xl"
                 style={{ x: leftXTwo, y: bottomY }}
-                alt=""
             />
         </div>
     )

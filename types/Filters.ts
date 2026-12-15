@@ -1,2 +1,2 @@
 export type Category = "Chiens" | "Chiots";
-export type SubCategory = "Mâles" | "Femalles";
+export type SubCategory = "Mâles" | "Femelles";

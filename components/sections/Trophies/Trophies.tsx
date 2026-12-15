@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import s from "./style.module.scss";
 import { cn } from "@/helpers";
@@ -5,9 +6,9 @@ import { boldonse, raleway_regular } from "@/fonts/fonts";
 import { CircleStar } from "lucide-react";
 
 const TROPHIES = [
-    { dog: "Mirco", competition: "Jeune Champion de France", subtitle: "novembre de 2018" },
-    { dog: "Tommy De La Fortune De Magie", competition: "C.A.C.S. — BOS", subtitle: "Mulhouse" },
-    { dog: "V-turbo De La Fortune De Magie", competition: "Meilleur Baby", subtitle: "Mulhouse" },
+    { dog: "Mirco", competition: "Jeune Champion de France", subtitle: "novembre 2018" },
+    { id: 1387246, dog: "Tommy De La Fortune De Magie", competition: "C.A.C.S. — BOS", subtitle: "Mulhouse" },
+    { id: 1424572, dog: "V-turbo De La Fortune De Magie", competition: "Meilleur Baby", subtitle: "Mulhouse" },
 ];
 
 export const Trophies = ({
@@ -22,16 +23,17 @@ export const Trophies = ({
             s.trophies_section,
             className,
         )}>
+            <h2 className="sr-only">Résultats en expositions canines</h2>
             <div className={s.trophies_centralized}>
                 <Image
                     src="/pink_trophy.png"
                     width={300}
-                    height={600}
-                    alt="pink trophy"
+                    height={300}
+                    alt=""
                 />
 
                 <ul className={s.trophies_list}>
-                    {TROPHIES.map(({ dog, competition, subtitle }, idx)=>
+                    {TROPHIES.map(({ id, dog, competition, subtitle }, idx)=>
                         <li
                             key={competition}
                             className={cn(
@@ -50,7 +52,7 @@ export const Trophies = ({
                                     s.trophy_container__dog,
                                     boldonse.className
                                 )}>
-                                    {dog}
+                                    {id ? <Link href={`/dogs/${id}`}>{dog}</Link> : dog}
                                 </span>
                                 <span className={cn(
                                     s.trophy_container__competition,

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ImageSlider } from "@/components/ImageSlider/ImageSlider";
 import { Contact } from "@/components/sections/Contact/Contact";
 import { Dog, Puppy } from "@/types/Dogs";
@@ -27,6 +28,8 @@ export const PageView = ({
                 <div className={s.dog_profile_section}>
                     <ImageSlider
                         isLarge
+                        isHrefActive={false}
+                        goodName={pet.name}
                         images={pet.images}
                         goodId={pet.id}
                     />
@@ -45,6 +48,9 @@ export const PageView = ({
                             specs={specs}
                             pet={pet}
                         />
+                        <Link className="text-center underline" href={isPuppy(pet) ? "/dogs?category=Chiots" : "/dogs"}>
+                            {isPuppy(pet) ? "Voir nos chiots" : "Voir nos chiens"}
+                        </Link>
                     </article>
                 </div>
 

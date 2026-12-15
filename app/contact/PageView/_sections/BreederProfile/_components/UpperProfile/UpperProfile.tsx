@@ -12,7 +12,8 @@ export const UpperProfile = ()=> {
                     src="/breeder.png"
                     width={150}
                     height={150}
-                    alt="breeder"
+                    loading="eager"
+                    alt="Olena, éleveuse de Spitz nains"
                 />
             </div>
 
@@ -27,7 +28,7 @@ export const UpperProfile = ()=> {
                 <span className={cn(
                     s.profile_upper__subtitle,
                 )}>
-                    super éleveur
+                    éleveuse
                 </span>
             </div>
         </div>

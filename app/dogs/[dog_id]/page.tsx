@@ -1,44 +1,30 @@
-import dogs from "@/json/dogs.json";
-import puppies from "@/json/puppies.json";
 import { notFound } from "next/navigation";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { SEO } from "@/helpers/seo";
+import { animals } from "@/libs/animals";
 import { PageView } from "./page/PageView";
-import { Suspense } from "react";
-import { Dog, Puppy } from "@/types/Dogs";
-
-const animals = [
-    ...dogs.male,
-    ...dogs.females,
-    ...puppies,
-] as (Dog | Puppy)[];
 
 export function generateStaticParams() {
-    return animals.map(({ id }) => ({
-        dog_id: String(id),
-    }));
+    return animals.map(({ id }) => ({ dog_id: String(id) }));
 }
 
-type DogPageProps = {
-    params: Promise<{ dog_id: string }>;
-};
+type Props = PageProps<"/dogs/[dog_id]">;
 
-export default function DogPage({ params }: DogPageProps) {
+async function getPet(params: Props["params"]) {
+    const { dog_id } = await params;
+    return animals.find(({ id }) => String(id) === dog_id) ?? notFound();
+}
+
+export async function generateMetadata({ params }: Props) {
+    return SEO.metadata(SEO.profile(await getPet(params)));
+}
+
+export default async function DogPage({ params }: Props) {
+    const pet = await getPet(params);
     return (
         <main>
-            <Suspense fallback={<p role="status">Chargement de la fiche…</p>}>
-                <DogDetails params={params} />
-            </Suspense>
+            <JsonLd data={SEO.graph(SEO.profile(pet))} />
+            <PageView pet={pet} />
         </main>
     );
-}
-
-async function DogDetails({ params }: DogPageProps) {
-    const { dog_id } = await params;
-
-    const pet = animals.find(
-        ({ id }) => String(id) === dog_id
-    );
-
-    if (!pet) notFound();
-
-    return <PageView pet={pet} />;
 }

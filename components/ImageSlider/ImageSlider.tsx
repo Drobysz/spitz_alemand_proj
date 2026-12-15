@@ -14,9 +14,9 @@ import { cn } from "@/helpers";
 // Without a `sizes` hint a `fill` image is treated as full-viewport wide
 // and the largest source gets downloaded for every card.
 const CARD_IMAGE_SIZES =
-    "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 320px";
+    "(max-width: 1224px) 33vw, 374px";
 const LARGE_IMAGE_SIZES =
-    "(max-width: 767px) 100vw, (max-width: 1023px) 40vw, 400px";
+    "(max-width: 1224px) 50vw, 592px";
 
 export const ImageSlider = ({
     images,
@@ -82,6 +82,7 @@ export const ImageSlider = ({
                         imgIdx={imgIdx}
                         setImgIdx={setImgIdx}
                         sizes={LARGE_IMAGE_SIZES}
+                        eager
                         goodName={goodName}
                     />
                 </Lens>

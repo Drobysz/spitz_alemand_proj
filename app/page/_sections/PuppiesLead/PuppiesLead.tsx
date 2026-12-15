@@ -3,9 +3,9 @@
 import { GlidingImageBackground } from "@/components/animations/Backgrounds/GlidingImageBackground/GlidingImageBackground"
 import s from "./style.module.scss";
 import { cn } from "@/helpers";
-import { boldonse } from "@/fonts/fonts";
-import { DefaultBtn } from "@/components";
-import { redirect } from "next/navigation";
+import { boldonse, raleway_regular } from "@/fonts/fonts";
+import Link from "next/link";
+import button from "@/components/buttons/DefaultBtn/style.module.scss";
 
 export const PuppiesLead = ()=> {
     return (
@@ -24,12 +24,12 @@ export const PuppiesLead = ()=> {
                             Et si votre plus belle rencontre était encore à venir ?
                         </h2>
 
-                        <DefaultBtn 
-                            className="w-fit"
-                            onClick={()=> redirect("/puppies")}
+                        <Link
+                            className={cn("w-fit", button.default_btn, raleway_regular.className)}
+                            href="/dogs?category=Chiots"
                         >
                             Voir les chiots
-                        </DefaultBtn>
+                        </Link>
                     </div>
                 </div>
             </GlidingImageBackground>
