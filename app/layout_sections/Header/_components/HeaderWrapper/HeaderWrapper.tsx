@@ -1,6 +1,6 @@
 "use client";
 
-import { ReactNode, useState } from "react";
+import { ReactNode, useRef, useState } from "react";
 import { motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { cn } from "@/helpers";
 import { useWindowWidth } from "@/hooks";
@@ -16,6 +16,7 @@ export const HeaderWrapper = ({
     children: ReactNode;
 })=> {
     const { scrollY } = useScroll();
+    const scrollDistance = useRef(0);
     const [narrowed, setNarrowed] = useState(false);
     const [direction, setDirection] = useState<Direction>("up");
     const isDesktop = useWindowWidth(660) as boolean;
@@ -27,23 +28,44 @@ export const HeaderWrapper = ({
             setNarrowed(false);
         };
 
-        const diff = current - (scrollY.getPrevious() ?? 0);
-        setDirection(diff > 30 ? "down" : "up");
+        const previous = scrollY.getPrevious() ?? current;
+        const diff = current - previous;
+
+        if (current <= 100) {
+            setDirection("up");
+            scrollDistance.current = 0;
+            return;
+        }
+        
+        if (diff == 0) return;
+
+        if (Math.sign(diff) !== Math.sign(scrollDistance.current)) {
+            scrollDistance.current = 0;
+        }
+
+        scrollDistance.current += diff;
+
+        if (scrollDistance.current >= 30) {
+            setDirection("down");
+            scrollDistance.current = 0;
+        } else if (scrollDistance.current <= -15) {
+            setDirection("up");
+            scrollDistance.current = 0;
+        }
     });
 
     return (
         <motion.header
             className={cn(
                 className,
-                (narrowed || !isDesktop) && "bg-gray-900/90"
+                (narrowed || !isDesktop) ? "bg-gray-300/50" : "bg-white"
             )}
             animate={{
-                backdropFilter: (narrowed || !isDesktop) ? "blur(10px)" : "none",
-                backgroundColor: narrowed ? "#e6e5e5" : "white",
+                backdropFilter: (narrowed || !isDesktop) ? "blur(15px)" : "none",
                 
                 width: (narrowed && isDesktop) ? "70%" : "100%",
                 justifyContent: "space-between",
-                y: direction === "up" ? "0%" : "100%",
+                y: direction === "up" ? "0%" : "-150%",
             }}
             transition={{
                 type: "spring",
