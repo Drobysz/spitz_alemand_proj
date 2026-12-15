@@ -23,13 +23,15 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body
-        className="bg-gray-200 px-2"
+        className="bg-gray-200 px-3"
       >
         <GlobalContextProvider>
           <SmoothScrollContextProvider>
             <div>
               <Header />
-              {children}
+              <div className="min-h-screen">
+                {children}
+              </div>
               <Footer />
               <LayoutOverlays />
             </div>
