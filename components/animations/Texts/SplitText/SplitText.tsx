@@ -61,7 +61,7 @@ export const SplitText = <T extends Tag>({
                                 style={{
                                     "--char-delay": `${(
                                         (delayChildren ?? 0) +
-                                        wId * 0.23 +
+                                        wId * 0.14 +
                                         cId * 0.03
                                     )}s`,
                                 } as CSSProperties}
