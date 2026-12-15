@@ -25,7 +25,15 @@ export const Navigation = ()=> {
                 </p>
 
                 <UnderlinedInnerLink
-                    href="#"
+                    href="https://drobysz.agency/fr"
+                    colorLine="dark"
+                    blank
+                >
+                    Développé par Drobysz
+                </UnderlinedInnerLink>
+
+                <UnderlinedInnerLink
+                    href="/documents"
                     colorLine="dark"
                 >
                     Mentions legales
@@ -47,10 +55,11 @@ export const Navigation = ()=> {
                         <ul
                             className={s.nav_column__list}
                         >
-                            {category_list.map(({ title, href })=>
+                            {category_list.map(({ title, href, blank })=>
                                 <UnderlinedLink
                                     key={title}
                                     href={href}
+                                    blank={blank}
                                     colorLine="primary"
                                 >
                                     {title}
