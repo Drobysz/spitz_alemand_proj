@@ -1,0 +1,16 @@
+@reference "tailwindcss";
+
+.intro_paragraph_section {
+    @apply h-[65dvh]
+        flex
+        justify-center
+        items-center;
+}
+
+.intro_paragraph {
+    @apply max-w-160
+        shrink-0
+        text-2xl
+        text-zinc-500
+        text-center;
+}
