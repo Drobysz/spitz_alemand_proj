@@ -48,7 +48,7 @@ export const HeroOverlays = ({
                         as="h1"
                         className={s.bottom_bar__title}
                     >
-                        Spitz  allemands
+                        Spitz poméraniens
                     </RaisingText>
 
                     <SplitText
@@ -59,7 +59,7 @@ export const HeroOverlays = ({
                             impact.className
                         )}
                     >
-                        Lorem ipsum lorem ipsum lorem ipsum lorem ipsum
+                        De la Fortune de Magie — Élevage de Spitz nains
                     </SplitText>
                 </motion.div>
             </div>
