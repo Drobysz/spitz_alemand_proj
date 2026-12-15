@@ -1,0 +1,100 @@
+@reference "tailwindcss";
+@reference "../../../globals.css";
+
+.section {
+    @apply pt-30 px-4 
+        flex flex-col
+        items-center
+        gap-8
+        max-[530px]:px-0
+        max-[530px]:py-7;
+}
+
+.title {
+    @apply bg-clip-text 
+        text-transparent
+        bg-linear-to-b 
+        leading-28
+        from-brand
+        to-gray-200
+        to-95%
+        text-7xl 
+        font-bold
+        max-[530px]:text-8xl;
+}
+
+.faq_list {
+    @apply flex 
+        flex-col 
+        gap-3 
+        max-w-200
+        max-[530px]:gap-1.5;
+}
+
+.faq_element {
+    @apply w-full p-5
+        shrink-0
+        text-white
+        rounded-2xl
+        bg-brand
+        max-[720px]:p-3.5
+        max-[530px]:p-2.5
+        max-[530px]:rounded-xl;
+
+    &__upper_part {
+        @apply flex 
+            items-center 
+            gap-8
+            max-[530px]:gap-4;
+    }
+
+    &__title {
+        @apply leading-6 
+            pb-0.5 text-xl
+            transition-transform 
+            ease-in 
+            duration-150
+            max-[720px]:text-xl
+            max-[530px]:text-base
+            max-[530px]:leading-4
+            max-[420px]:text-sm;
+    }
+
+    &__title_arrow_space {
+        @apply flex 
+            justify-between
+            gap-2
+            items-center 
+            w-full;
+    }
+
+    &__enum_tag {
+        @apply text-xl 
+            transition-transform 
+            ease-in duration-200
+            max-[530px]:text-lg;
+    }
+
+    &__arrow_wrap {
+        @apply w-7 h-7
+            flex
+            justify-center
+            items-center
+            max-[530px]:w-5
+            max-[530px]:h-5;
+    }
+
+    &__arrow {
+        @apply transition-transform 
+            ease-in duration-150;
+    }
+
+    &__desc {
+        @apply pt-5
+            uppercase
+            text-white
+            max-[720px]:text-[10px]
+            max-[530px]:text-[8px]
+            max-[530px]:pt-2;
+    }
+}

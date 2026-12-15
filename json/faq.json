@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "question": "Quel est le caractère du Spitz poméranien?",
+        "response": "Vif, curieux et affectueux, le Spitz poméranien est un petit chien doté d’une grande personnalité. Très attaché à ses proches, il apprécie les jeux, les moments de complicité et la vie aux côtés de sa famille."
+    },
+    {
+        "id": 2,
+        "question": "Le Spitz nain peut-il vivre en appartement?",
+        "response": "Oui, sa petite taille lui permet de s’adapter à la vie en appartement. Il a néanmoins besoin de promenades quotidiennes, de stimulation et d’une éducation adaptée, notamment pour apprendre à maîtriser ses aboiements."
+    },
+    {
+        "id": 3,
+        "question": "Comment entretenir son pelage?",
+        "response": "Le Spitz poméranien possède un double pelage qui nécessite un brossage régulier, particulièrement pendant les périodes de mue. Un entretien adapté permet de préserver la beauté de sa fourrure et la santé de sa peau."
+    },
+    {
+        "id": 4,
+        "question": "Quel est le prix d’un Spitz poméranien?",
+        "response": "Le prix d’un chiot peut varier selon ses origines et les caractéristiques de la portée. Nous vous invitons à nous contacter pour connaître nos tarifs et les conditions d’acquisition de nos chiots."
+    },
+    {
+        "id": 5,
+        "question": "Comment accueillir un chiot de notre élevage?",
+        "response": "La première étape consiste à découvrir nos chiots et à nous contacter pour échanger autour de votre projet. L’arrivée d’un chiot se prépare avec réflexion, dans le respect de ses besoins et des formalités liées à son acquisition."
+    }
+]
