@@ -1,0 +1,33 @@
+@reference "tailwindcss";
+@reference "../../../../globals.css";
+
+.contact_section {
+    @apply flex
+        justify-center;
+}
+
+.contact_card {
+    @apply shrink-0
+        max-w-285
+        w-full
+        bg-white
+        rounded-2xl
+        shadow-card
+        p-4
+        max-h-[30dvh]
+        h-full
+        flex
+        justify-center
+        items-center
+        gap-10
+        text-xl
+        uppercase;
+}
+
+.contact_copy {
+    @apply flex gap-2
+        items-center
+        hover:text-brand;
+
+    transition: color 0.2s ease-out;
+}
