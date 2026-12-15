@@ -1,7 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    remotePatterns: [
+      new URL("https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/**"),
+      new URL("https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/eleveurs/230/45999/portees/**"),
+      new URL("https://www.chiens-de-france.com/photo/eleveurs/230/45999/album/**"),
+      new URL("https://www.chiens-de-france.com/photo/eleveurs/230/45999/portees/**"),
+    ],
+  },
   experimental: {
     agentFeedback: true,
   },
