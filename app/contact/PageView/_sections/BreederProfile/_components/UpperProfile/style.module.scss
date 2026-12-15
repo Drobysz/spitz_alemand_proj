@@ -1,0 +1,26 @@
+@reference "tailwindcss";
+
+.profile_upper {
+    @apply flex
+        flex-col
+        gap-6
+        items-center;
+
+    &__first_last_name_sect {
+        @apply flex
+            flex-col
+            gap-1
+            items-center;
+    }
+
+    &__title {
+        @apply text-2xl;
+    }
+
+    &__subtitle {
+        @apply text-sm
+            uppercase
+            text-zinc-600
+            font-bold;
+    }
+}
