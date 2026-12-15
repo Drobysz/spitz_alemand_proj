@@ -1,0 +1,52 @@
+[
+    {
+        "id": 2198235,
+        "name": "Chiot N°1",
+        "breed": "Spitz allemand",
+        "sex": "female",
+        "birthDate": "2026-09-21",
+        "availableFrom": "2026-12-21",
+        "lofRegistered": true,
+        "litterCode": "LOF-2026030078-2026-3",
+        "father": "Tommy De La Fortune De Magie",
+        "mother": "Rita charme De La Fortune De Magie",
+        "images": [
+            "https://www.chiens-de-france.com/photo/eleveurs/230/45999/portees/202611292138256b0c8d41325c1.jpg",
+            "https://www.chiens-de-france.com/photo/eleveurs/230/45999/portees/202611292140376b0c8dc5bd13a.jpg"
+        ],
+        "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chiots-a-vendre/495224"
+    },
+    {
+        "id": 2198236,
+        "name": "Chiot N°2",
+        "breed": "Spitz allemand",
+        "sex": "female",
+        "birthDate": "2026-09-21",
+        "availableFrom": "2026-12-21",
+        "lofRegistered": true,
+        "litterCode": "LOF-2026030078-2026-3",
+        "father": "Tommy De La Fortune De Magie",
+        "mother": "Rita charme De La Fortune De Magie",
+        "images": [
+            "https://www.chiens-de-france.com/photo/eleveurs/230/45999/portees/202611292139426b0c8d8ea22b0.jpg",
+            "https://www.chiens-de-france.com/photo/eleveurs/230/45999/portees/202611292139436b0c8d8f624e9.jpg"
+        ],
+        "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chiots-a-vendre/495224"
+    },
+    {
+        "id": 2198226,
+        "name": "B-Soleil",
+        "breed": "Spitz allemand",
+        "sex": "female",
+        "birthDate": "2026-09-19",
+        "availableFrom": "2026-12-19",
+        "lofRegistered": true,
+        "litterCode": "LOF-2026021107-2026-4",
+        "father": "Only champion golden ron",
+        "mother": "Victoria Flamme De La Fortune De Magie",
+        "images": [
+            "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/eleveurs/230/45999/portees/202611192210106aff65b23408a.jpg"
+        ],
+        "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chiots-a-vendre/495222"
+    }
+]

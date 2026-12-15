@@ -1,0 +1,325 @@
+{
+    "male": [
+        {
+            "id": 1479352,
+            "name": "B-GUCCY De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "male",
+            "birthDate": "2026-07-02",
+            "color": "crème",
+            "microchip": "250269611907246",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": null,
+            "dnaTested": null,
+            "father": "Tommy De La Fortune De Magie",
+            "mother": "Vanille De La Fortune De Magie",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2026_11/202611062226256aee4601c5996.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1479352"
+        },
+        {
+            "id": 1290575,
+            "name": "Only champion golden ron",
+            "breed": "Spitz allemand",
+            "sex": "male",
+            "birthDate": "2021-01-30",
+            "color": "orange",
+            "microchip": "643094100745226",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "CH. art collection Enjoy your life",
+            "mother": "jul's poms Banana nana",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2023_02/chiens-Spitz-allemand-ee3f859f-0258-aa74-291d-ee90e6db948f_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1290575"
+        },
+        {
+            "id": 1211115,
+            "name": "Paco star De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "male",
+            "birthDate": "2019-05-10",
+            "color": "orange",
+            "microchip": "250269608382021",
+            "lofRegistered": true,
+            "registrationNumber": "LOF 5 SPIT.49887/0",
+            "rating": "1 - Confirmé",
+            "dnaTested": null,
+            "father": "Tseylans charokki",
+            "mother": "Margo queen De La Fortune De Magie",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2020_04/chiens-Spitz-allemand-c14465ff-88d2-45d4-d1d7-d9ca78e4650e_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1211115"
+        },
+        {
+            "id": 1290573,
+            "name": "Sheridam De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "male",
+            "birthDate": "2021-03-10",
+            "color": "crème",
+            "microchip": "250269608874830",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "Mirco beautiful De La Fortune De Magie",
+            "mother": "blagorodnaya Bagira",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2022_01/chiens-Spitz-allemand-2e6545fb-d8f3-9a14-7108-5fe707b3927e_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1290573"
+        },
+        {
+            "id": 1387246,
+            "name": "Tommy De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "male",
+            "birthDate": "2022-11-14",
+            "color": "orange",
+            "microchip": "250269610436724",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "Only champion golden ron",
+            "mother": "riky Rita",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2024_08/chiens-Spitz-allemand-4925ba55-bff4-c744-c9e9-e5226a4c3563_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1387246"
+        },
+        {
+            "id": 1424572,
+            "name": "V-turbo De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "male",
+            "birthDate": "2024-10-25",
+            "color": "orange",
+            "microchip": "250269611204248",
+            "lofRegistered": true,
+            "registrationNumber": "68798",
+            "rating": null,
+            "dnaTested": null,
+            "father": "Tommy De La Fortune De Magie",
+            "mother": "Rita charme De La Fortune De Magie",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2025_04/chiens-Spitz-allemand-4027ddfc-78e8-dd74-2d3e-834c9916e692_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1424572"
+        }
+    ],
+    "females": [
+        {
+            "id": 1481095,
+            "name": "Amore De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2025-10-28",
+            "color": "orange",
+            "microchip": "2502696a27141116",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "Tommy De La Fortune De Magie",
+            "mother": "Margo queen De La Fortune De Magie",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2026_11/202611231135156b0416e3ce46e.png"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1481095"
+        },
+        {
+            "id": 1479354,
+            "name": "ANGEL De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2025-10-28",
+            "color": null,
+            "microchip": "250269611714124",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": null,
+            "father": "Tommy De La Fortune De Magie",
+            "mother": "Margo queen De La Fortune De Magie",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2026_11/202611231122136b0413d512111.png"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1479354"
+        },
+        {
+            "id": 1387217,
+            "name": "Rachana (Sans Affixe)",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2020-11-09",
+            "color": "Noi.Mar.fau",
+            "microchip": "250269608785343",
+            "lofRegistered": true,
+            "registrationNumber": "LOF 5 SPIT.57636/118",
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "malenkiy lvenok Yustan",
+            "mother": "malenkiy lvenok Tamila",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2024_08/202611231122596b041403894d7.png"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1387217"
+        },
+        {
+            "id": 1330288,
+            "name": "riky Rita",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2020-12-25",
+            "color": "orange",
+            "microchip": "250269608937508",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": null,
+            "father": "harmonie yin yang Niky",
+            "mother": "malenkiy lvenok Giselle",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2024_08/chiens-Spitz-allemand-9b7b5ced-22e4-6164-7581-0da1f6697374_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1330288"
+        },
+        {
+            "id": 1222650,
+            "name": "Rita charme De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2020-04-19",
+            "color": "crème",
+            "microchip": "250269608701459",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": null,
+            "dnaTested": null,
+            "father": "Mirco beautiful De La Fortune De Magie",
+            "mother": "blagorodnaya Bagira",
+            "images": [
+                "https://www.chiens-de-france.com/photo/eleveurs/230/45999/album/7e89677a-18f0-a194-7d1e-b52c0875cb4d_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1222650"
+        },
+        {
+            "id": 1334464,
+            "name": "roxanne",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2020-08-04",
+            "color": "orange",
+            "microchip": "250269608733796",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": null,
+            "father": "Parker iz versavii",
+            "mother": "harmonie yin yang Nancy",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2024_08/chiens-Spitz-allemand-a7f27af9-956f-1524-613f-9f0c7ce6a0e9_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1334464"
+        },
+        {
+            "id": 1387254,
+            "name": "Tory De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2022-11-14",
+            "color": "orange",
+            "microchip": "250269610436850",
+            "lofRegistered": true,
+            "registrationNumber": null,
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "Only champion golden ron",
+            "mother": "riky Rita",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2024_08/chiens-Spitz-allemand-34bc58d0-b70f-03a4-016d-4d1caaf0cba3_min.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1387254"
+        },
+        {
+            "id": 1454530,
+            "name": "V'Angelina jolie De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2024-05-04",
+            "color": "crème",
+            "microchip": "250269611182698",
+            "lofRegistered": true,
+            "registrationNumber": "LOF 5 SPIT. 67321/67321",
+            "rating": "1 - Confirmé",
+            "dnaTested": null,
+            "father": "Sheridam De La Fortune De Magie",
+            "mother": "Rachana (Sans Affixe)",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2026_02/202611231123326b04142401312.png"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1454530"
+        },
+        {
+            "id": 1454536,
+            "name": "Vanille De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2024-10-20",
+            "color": "orange",
+            "microchip": "250269611204454",
+            "lofRegistered": true,
+            "registrationNumber": "LOF 5 SPIT. 68796",
+            "rating": "1 - Confirmé",
+            "dnaTested": null,
+            "father": "Sheridam De La Fortune De Magie",
+            "mother": "Tory De La Fortune De Magie",
+            "images": [
+                "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2026_02/202609271635396ab929bbb3504.jpg"
+            ],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1454536"
+        },
+        {
+            "id": 1454533,
+            "name": "Vera Flower De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2024-04-17",
+            "color": "orange",
+            "microchip": "250269611261401",
+            "lofRegistered": true,
+            "registrationNumber": "LOF 5 SPIT. 67198",
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "Tommy De La Fortune De Magie",
+            "mother": "Margo queen De La Fortune De Magie",
+            "images": [],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1454533"
+        },
+        {
+            "id": 1454532,
+            "name": "Victoria Flamme De La Fortune De Magie",
+            "breed": "Spitz allemand",
+            "sex": "female",
+            "birthDate": "2024-04-17",
+            "color": "orange",
+            "microchip": "250269611261709",
+            "lofRegistered": true,
+            "registrationNumber": "LOF 5 SPIT. 67197",
+            "rating": "1 - Confirmé",
+            "dnaTested": true,
+            "father": "Tommy De La Fortune De Magie",
+            "mother": "Margo queen De La Fortune De Magie",
+            "images": [],
+            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1454532"
+        }
+    ]
+}
