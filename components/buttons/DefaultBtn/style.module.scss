@@ -1,0 +1,24 @@
+@reference "tailwindcss";
+@reference "../../../app/globals.css";
+
+.default_btn {
+    @apply rounded-full
+        px-8 py-3
+        text-sm
+        uppercase
+        bg-gray-500/30
+        backdrop-blur-sm
+        text-white
+        active:scale-96;
+
+    &:hover {
+        @apply bg-brand
+            scale-98
+            backdrop-blur-none;
+    }
+
+    transition: 
+        scale 0.2s ease-out,
+        color 0.2s ease-out,
+        filter 0.2s ease-out,;
+}
