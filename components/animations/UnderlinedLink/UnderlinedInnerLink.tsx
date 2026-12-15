@@ -9,11 +9,13 @@ export const UnderlinedInnerLink = ({
 	href,
 	children,
 	colorLine = "light",
+	blank = false
 }: UnderlinedLinkProps)=> {
 	return (
 		<span className="relative">
 			<Link
 				href={href}
+				target={blank ? "_blank" : "_self"}
 				className={cn(
 					className,
 					styles.underline_link

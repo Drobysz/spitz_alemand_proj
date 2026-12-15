@@ -9,6 +9,7 @@ export const UnderlinedLink = ({
 	href,
 	children,
 	colorLine = "light",
+	blank = false,
 	...props
 }: UnderlinedLinkProps)=> {
 	return (
@@ -19,7 +20,10 @@ export const UnderlinedLink = ({
 			)}
 			{...props}
 		>
-			<Link href={href}>
+			<Link 
+				href={href}
+				target={blank ? "_blank" : "_self"}
+			>
 				<span>{children}</span>
 				<span className={cn(
 					styles.underline, {
