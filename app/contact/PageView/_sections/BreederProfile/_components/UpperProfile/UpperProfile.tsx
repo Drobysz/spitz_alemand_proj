@@ -8,7 +8,7 @@ export const UpperProfile = ()=> {
         <div className={s.profile_upper}>
             <div className="w-37.5 h-37.5">
                 <Image
-                    className="rounded-full"
+                    className={s.profile_upper__image}
                     src="/breeder.png"
                     width={150}
                     height={150}

@@ -6,6 +6,12 @@
         gap-6
         items-center;
 
+    &__image {
+        @apply rounded-full 
+            object-cover 
+            h-full w-full;
+    }
+
     &__first_last_name_sect {
         @apply flex
             flex-col
