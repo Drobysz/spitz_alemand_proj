@@ -1,0 +1,19 @@
+@reference "tailwindcss";
+@reference "../../../../../../globals.css";
+
+.quote_card {
+    @apply p-4
+        flex
+        flex-col
+        gap-4
+        justify-around
+        rounded-3xl
+        bg-white
+        shadow-card
+        h-full;
+}
+
+.quote_text {
+    @apply text-lg
+        text-zinc-600;
+}
