@@ -2,10 +2,9 @@ const footerNavigation = [
     { 
         category_title: "menu", 
         category_list: [
-            { title: "about us", href: "/" },
+            { title: "page d'accueil", href: "/" },
             { title: "chiens", href: "/dogs" },
             { title: "chiots", href: "/puppies" },
-            { title: "gallery", href: "/gallery" },
         ]
     },
     { 
@@ -15,7 +14,7 @@ const footerNavigation = [
             { title: "whatsapp", href: "/wa.me/0663620395" },
         ]
     },{ 
-        category_title: "social networks", 
+        category_title: "réseaux sociaux", 
         category_list: [
             { title: "instagram", href: "#" },
             { title: "facebook", href: "#" },

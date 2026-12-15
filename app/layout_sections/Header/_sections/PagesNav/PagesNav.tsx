@@ -2,10 +2,9 @@ import { NavElement } from "../../_components";
 import s from "../../style.module.scss";
 
 const PAGES = [
-    { href: "/", label: "about us" },
+    { href: "/", label: "page d'accueil" },
     { href: "/dogs", label: "chiens" },
     { href: "/puppies", label: "chiots" },
-    { href: "/gallery", label: "gallery" },
 ];
 
 export const PagesNav = ()=> {
