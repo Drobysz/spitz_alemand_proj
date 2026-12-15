@@ -44,7 +44,6 @@ html.is-switcher-hovered * {
   --color-gray-700: #5C6470;
   --color-gray-800: #3F454F;
   --color-gray-900: #24272D;
-  --color-brand: #ec7bbb;
   --color-brand-dark: #1c1c1c;
 
   /* palette of the shades of sand */
@@ -60,5 +59,9 @@ html.is-switcher-hovered * {
   --color-primary-900: #3A3423;
 
   /* custom colors */
-  --color-star:   #FFCB29;
+  --color-star: #FFCB29;
+  --color-brand: #ec7bbb;
+
+  /* custom shadows */
+  --shadow-card: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 }
