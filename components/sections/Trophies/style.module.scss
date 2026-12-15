@@ -1,0 +1,53 @@
+@reference "tailwindcss";
+@reference "../../../app/globals.css";
+
+.trophies_section {
+    @apply flex
+        justify-center;
+}
+
+.trophies_centralized {
+    @apply flex
+        flex-col
+        items-center
+        gap-8
+        bg-white
+        rounded-3xl
+        shadow-2xl
+        px-10
+        py-6
+        shadow-card;
+}
+
+.trophies_list {
+    @apply flex
+        items-center;
+}
+
+.trophy_container {
+    @apply flex
+        px-6
+        items-center;
+
+    &__trophy_info {
+        @apply flex
+            flex-col
+            px-4;
+    }
+
+    &__dog {
+        @apply text-sm;
+    }
+
+    &__competition {
+        @apply text-base
+            pt-1
+            text-zinc-700;
+    }
+
+    &__subtitle {
+        @apply text-base
+            text-zinc-500
+            font-bold;
+    }
+}
