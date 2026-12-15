@@ -1,19 +1,22 @@
 import { NavElement } from "../../_components";
 
+const PAGES = [
+    { href: "/documents", label: "documents" },
+    { href: "/contact", label: "contact" },
+];
+
 export const ContactNav = ()=> {
     return (
         <nav>
             <ul className="flex gap-4">
-                <NavElement
-                    href="/gallery"
-                >
-                    links
-                </NavElement>
-                <NavElement
-                    href="/contacts"
-                >
-                    contact
-                </NavElement>    
+                {PAGES.map(({href, label})=> 
+                    <NavElement
+                        key={href}
+                        href={href}
+                    >
+                        {label}
+                    </NavElement>
+                )}   
             </ul>
         </nav>
     )
