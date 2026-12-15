@@ -1,0 +1,52 @@
+@reference "tailwindcss";
+@reference "../../../../../app/globals.css";
+
+.bottomBar {
+    @apply absolute
+        w-full
+        left-0
+        bottom-0
+        p-1.5;
+
+    &__inner_content {
+        @apply rounded-3xl
+            bg-zinc-700/90
+            backdrop-blur-lg
+            h-50
+            w-full
+            grid
+            grid-cols-3
+            gap-1
+            p-1.5
+            text-white;
+    }
+
+    &__inner_container {
+        @apply p-2
+            flex
+            flex-col
+            justify-between
+            cursor-pointer
+            transition-colors
+            duration-150
+            ease-in
+            rounded-2xl
+            z-10
+            hover:bg-gray-500/20;
+    }
+
+    &__accented_container {
+        @apply col-span-2
+            hover:bg-brand/80;
+    }
+
+    &__arrow_wrapper {
+        @apply p-2
+            bg-gray-400
+            rounded-full;
+    }
+
+    &__paragragh {
+        @apply text-3xl;
+    }
+}

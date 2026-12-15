@@ -1,0 +1,20 @@
+@reference "tailwindcss";
+
+.titleWrapper {
+    @apply overflow-hidden
+        absolute
+        inset-0
+        w-full
+        flex
+        justify-center
+        items-center
+        z-10
+        pointer-events-none;
+}
+
+.title {
+    @apply text-7xl
+        leading-24
+        text-white
+        pb-20;
+}
