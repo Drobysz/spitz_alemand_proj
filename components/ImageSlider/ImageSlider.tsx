@@ -51,7 +51,7 @@ export const ImageSlider = ({
                 className,
                 s.slider,
                 isLarge 
-                    ? "h-150 max-lg:h-110 max-md:h-90" 
+                    ? "h-150 max-[950px]:h-110 max-md:h-90" 
                     : "h-67.5 cursor-pointer"
         )}
 

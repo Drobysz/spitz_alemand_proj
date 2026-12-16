@@ -14,11 +14,15 @@
         py-4;
 
     &__spec {
-        @apply text-2xl;
+        @apply text-2xl
+            max-[450px]:text-base
+            max-[370px]:text-xs;
     }
 
     &__value {
         @apply text-xl
-        text-zinc-600; 
+        text-zinc-600
+        max-[450px]:text-base
+        max-[370px]:text-sm; 
     }
 }

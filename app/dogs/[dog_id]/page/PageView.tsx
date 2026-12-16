@@ -48,7 +48,10 @@ export const PageView = ({
                             specs={specs}
                             pet={pet}
                         />
-                        <Link className="text-center underline" href={isPuppy(pet) ? "/dogs?category=Chiots" : "/dogs"}>
+                        <Link
+                            className="text-center underline" 
+                            href={isPuppy(pet) ? "/dogs?category=Chiots" : "/dogs"}
+                        >
                             {isPuppy(pet) ? "Voir nos chiots" : "Voir nos chiens"}
                         </Link>
                     </article>
