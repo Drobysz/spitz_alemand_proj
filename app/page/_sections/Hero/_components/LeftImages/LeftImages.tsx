@@ -38,7 +38,7 @@ export const LeftImages = ({
                 height={5212}
                 sizes="18vw"
                 fetchPriority="low"
-                className="h-50 object-cover rounded-2xl"
+                className="h-50 max-[920px]:h-30 object-cover rounded-2xl"
                 style={{ x: leftXOne, y: topY }}
             />
 

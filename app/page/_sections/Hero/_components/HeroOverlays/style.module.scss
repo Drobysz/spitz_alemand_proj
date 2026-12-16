@@ -22,11 +22,26 @@
 
     &__title {
         @apply text-7xl
-            leading-27;
+            leading-27
+            max-[870px]:text-6xl
+            max-[870px]:leading-20
+            max-[540px]:text-5xl
+            max-[540px]:leading-16
+            max-[450px]:text-4xl
+            max-[450px]:leading-12
+            max-[365px]:text-3xl
+            max-[365px]:leading-10;
     }
 
     &__upper_subtitle {
         @apply text-3xl
-            leading-8;
+            leading-8
+            max-[870px]:text-2xl
+            max-[870px]:leading-6
+            max-[870px]:pt-3
+            max-[450px]:text-xl
+            max-[450px]:leading-5
+            max-[365px]:text-lg
+            max-[365px]:leading-4;
     }
 }

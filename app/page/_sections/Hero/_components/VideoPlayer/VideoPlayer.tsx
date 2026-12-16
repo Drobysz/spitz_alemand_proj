@@ -12,7 +12,7 @@ export const VideoPlayer = ()=> {
             playsInline
             className={s.video_tag_centralize}
         >
-            <source media="(max-width: 767px) and (orientation: portrait)" src="/hero/mobile-mobile.webm" type="video/webm" />
+            <source media="(max-width: 920px) and (orientation: portrait)" src="/hero/mobile-mobile.webm" type="video/webm" />
             <source
                 src="/hero/hero-desktop.webm"
                 type="video/webm"

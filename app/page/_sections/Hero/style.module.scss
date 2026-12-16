@@ -17,6 +17,17 @@
     @apply rounded-2xl
         overflow-hidden
         relative;
+
+    --target-width: clamp(25%, calc(45% - 1.5vw), 35%);
+    --target-height: clamp(40%, calc(5vw + 10%), 70%);
+
+    width: calc(
+        100% - (100% - var(--target-width)) * var(--width-progress, 0)
+    );
+
+    height: calc(
+        100% - (100% - var(--target-height)) * var(--height-progress, 0)
+    );
 }
 
 // .hero_container {
