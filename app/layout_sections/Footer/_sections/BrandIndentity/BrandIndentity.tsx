@@ -37,7 +37,7 @@ export const BrandIndentity = ()=> {
                 <motion.h2 
                     className={cn(
                         boldonse.className,
-                        "text-brand italic",
+                        "text-brand italic max-[950px]:hidden",
                         s.brand_title, s.italic
                     )}
                     layout="position"

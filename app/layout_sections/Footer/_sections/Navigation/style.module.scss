@@ -4,6 +4,7 @@
     @apply pt-8
         grid
         grid-cols-2
+        gap-4
         items-end
         justify-between
         text-sm;
@@ -15,7 +16,8 @@
         flex-col
         gap-1
         uppercase
-        text-xs;
+        text-xs
+        shrink-0;
 }
 
 .nav_columns_sect {
@@ -40,5 +42,44 @@
         @apply flex
             flex-col
             gap-2;
+    }
+}
+
+
+@media (max-width: 1020px) {
+    .navigation {
+        @apply grid-cols-1
+            gap-10;
+    }
+}
+
+@media (max-width: 470px) {
+    .nav_columns_sect {
+        @apply flex-wrap;
+    }
+}
+
+@media (max-width: 340px) {
+    .nav_column {
+        @apply gap-3
+            text-[0.625rem];
+
+        &__list {
+            @apply gap-1.5;
+        }
+    }
+
+    .nav_columns_sect {
+        @apply gap-7;
+    }
+
+    .copyright {
+        @apply text-[0.625rem]
+            leading-2.5;
+    }
+
+    .navigation {
+        @apply pt-4
+            gap-6;
     }
 }

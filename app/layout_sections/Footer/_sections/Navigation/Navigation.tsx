@@ -16,7 +16,7 @@ export const Navigation = ()=> {
         >
             <div className={s.copyright}>
                 <p>
-                    <span className="text-sm pr-1">
+                    <span className="text-sm max-[340px]:text-xs pr-1">
                         © <CurrentYear />
                     </span>
                     <span>

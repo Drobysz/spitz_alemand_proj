@@ -29,3 +29,31 @@
         gap-1!
         leading-3.5;
 }
+
+@media (max-width: 520px) {
+    .brand_title {
+        @apply leading-8
+            text-2xl;
+    }
+
+    .brand_sect {
+        @apply gap-3;
+    }
+}
+
+@media (max-width: 340px) {
+    .brand_title {
+        @apply leading-7
+            text-lg;
+    }
+
+    .brand_sect {
+        @apply gap-3
+            pb-4;
+    }
+
+    .subtitle {
+        @apply text-[0.688rem]
+            leading-3;
+    }
+}
