@@ -45,12 +45,6 @@ export const DogCard = ({
                     </span>
 
                     <span 
-                        className={s.dog_card__subtitle}
-                    >
-                        •
-                    </span>
-
-                    <span 
                         className={cn(
                             s.dog_card__subtitle,
                             raleway_regular.className

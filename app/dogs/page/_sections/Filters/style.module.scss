@@ -4,25 +4,35 @@
 .filters_section {
     @apply flex
         gap-8
-        px-3;
+        px-3
+        flex-wrap
+        max-[730px]:gap-3
+        max-[460px]:flex-col
+        max-[460px]:gap-1.5
+        max-[460px]:pl-3;
 }
 
 .title {
-    @apply text-2xl;
+    @apply text-2xl
+        max-[730px]:text-lg;
 }
 
 .filter {
     @apply flex
         gap-2
+        items-center
         w-fit
-        rounded-2xl
+        rounded-full
+        p-1
         bg-white;
 }
 
 .filter_option {
     @apply cursor-pointer
         rounded-full
-        px-2 py-1;
+        px-2 py-1
+        max-[730px]:text-xs
+        max-[460px]:text-[0.625rem];
 
     &:hover {
         @apply text-brand;

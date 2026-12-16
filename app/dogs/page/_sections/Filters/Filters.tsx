@@ -28,7 +28,11 @@ export const Filters = ({
                 boldonse.className
             )}
         >
-            <span className={s.title}>Filtres</span>
+            <span 
+                className={s.title}
+            >
+                Filtres
+            </span>
 
             <div className={s.filter}>
                 {CATEGORIES.map((cat)=>
