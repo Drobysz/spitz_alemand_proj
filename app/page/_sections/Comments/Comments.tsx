@@ -4,7 +4,6 @@ import { cn } from "@/helpers";
 import { boldonse, raleway_regular } from "@/fonts/fonts";
 import reviews from "@/json/reviews.json";
 import Quote from "@/assets/quote.svg";
-import { SplitText } from "@/components/animations/Texts/SplitText/SplitText";
 
 export const Comments = ()=> {
     return (
@@ -33,15 +32,14 @@ export const Comments = ()=> {
                                 className="w-5 h-5"
                             />
                             
-                            <SplitText 
+                            <p 
                                 className={cn(
                                     boldonse.className,
                                     s.comment
                                 )}
-                                tag="p"
                             >
                                 {review.comment}
-                            </SplitText>
+                            </p>
 
                             <div className={s.commentator_container}>
                                 <span className={s.commentator_container__title}>

@@ -1,15 +1,17 @@
 @reference "tailwindcss";
 
 .puppies_section {
-    @apply pt-20 pb-5;
+    @apply pt-20 pb-5
+        max-[550px]:pt-10;
 }
 
 .puppies_container {
     @apply h-screen 
         rounded-2xl 
         flex 
-        justify-center 
-        items-center;
+        justify-center
+        items-center
+        max-[550px]:h-[80dvh];
 }
 
 .centralize {
@@ -34,12 +36,23 @@
         text-white
         max-w-180
         text-center
-        leading-18;
+        leading-18
+
+        max-[760px]:text-3xl
+        max-[760px]:leading-12
+        max-[760px]:max-w-90
+        max-[420px]:text-xl
+        max-[420px]:leading-8;
 }
 
 .lead_paragraph {
     @apply text-4xl
         max-w-[80%]
         pt-5
-        leading-14;
+        leading-14
+        max-[760px]:text-3xl
+        max-[760px]:leading-10.5
+        max-[760px]:max-w-full
+        max-[550px]:text-xl
+        max-[550px]:leading-8;
 }
