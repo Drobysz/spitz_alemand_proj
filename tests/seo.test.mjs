@@ -18,6 +18,7 @@ const { pages, site } = await import("../libs/seo.ts");
 const pets = [...dogs.male, ...dogs.females, ...puppies];
 const origin = "https://kennel.test";
 Object.assign(process.env, {
+    VERCEL_PROJECT_PRODUCTION_URL: "", VERCEL_URL: "",
     NODE_ENV: "production", SITE_ENV: "production", VERCEL_ENV: "", NEXT_PUBLIC_SITE_URL: origin,
 });
 
@@ -39,6 +40,29 @@ test("local builds allow a missing origin while deployments require one", (t) =>
     assert.throws(() => SEO.origin("invalid"), /NEXT_PUBLIC_SITE_URL/);
     process.env.VERCEL_ENV = "production";
     assert.throws(() => SEO.root(), /NEXT_PUBLIC_SITE_URL/);
+});
+
+test("Vercel uses a stable canonical origin for production and preview", (t) => {
+    const { SITE_ENV, VERCEL_ENV, NEXT_PUBLIC_SITE_URL, VERCEL_PROJECT_PRODUCTION_URL, VERCEL_URL } = process.env;
+    t.after(() => Object.assign(process.env, {
+        SITE_ENV, VERCEL_ENV, NEXT_PUBLIC_SITE_URL, VERCEL_PROJECT_PRODUCTION_URL, VERCEL_URL,
+    }));
+    Object.assign(process.env, {
+        SITE_ENV: "", VERCEL_ENV: "production", NEXT_PUBLIC_SITE_URL: " ",
+        VERCEL_PROJECT_PRODUCTION_URL: "kennel.test", VERCEL_URL: "deployment.vercel.app",
+    });
+    assert.equal(SEO.root().metadataBase.origin, origin);
+    assert.equal(SEO.robots().sitemap, origin + "/sitemap.xml");
+    process.env.VERCEL_ENV = "preview";
+    assert.equal(SEO.canonical("/dogs"), origin + "/dogs");
+    assert.equal(SEO.page("home").robots.index, false);
+    assert.deepEqual(SEO.sitemap(pets), []);
+    process.env.VERCEL_PROJECT_PRODUCTION_URL = "";
+    assert.equal(SEO.origin(), "https://deployment.vercel.app");
+    process.env.NEXT_PUBLIC_SITE_URL = "https://custom.test";
+    assert.equal(SEO.origin(), "https://custom.test");
+    process.env.NEXT_PUBLIC_SITE_URL = "https://custom.test/path";
+    assert.throws(() => SEO.origin(), /NEXT_PUBLIC_SITE_URL/);
 });
 
 test("canonical paths ignore filters and cannot replace the origin", () => {

@@ -6,8 +6,17 @@ type Page = PageDefinition & { pet?: Pet };
 type Image = { url: string; alt: string; width?: number; height?: number };
 
 export class SEO {
+    private static configuredOrigin() {
+        const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+        if (explicit || !process.env.VERCEL_ENV) return explicit;
+
+        // Prefer the stable production domain even when rendering a preview.
+        const domain = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim() || process.env.VERCEL_URL?.trim();
+        return domain ? `https://${domain}` : undefined;
+    }
+
     static origin(
-        value = process.env.NEXT_PUBLIC_SITE_URL,
+        value = this.configuredOrigin(),
         required = process.env.NODE_ENV === "production" && Boolean(process.env.SITE_ENV || process.env.VERCEL_ENV),
     ) {
         const input = value?.trim();
