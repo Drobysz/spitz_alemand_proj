@@ -4,14 +4,16 @@
 .breeder_section {
     @apply flex
         pt-10
-        justify-center;
+        justify-center
+        max-[380px]:pt-2;
 }
 
 .centralized_content {
     @apply grid gap-4
         grid-cols-2
         items-center
-        max-w-285;
+        max-w-285
+        max-[920px]:grid-cols-1;
 }
 
 .breeder_card {
@@ -22,5 +24,8 @@
         gap-18
         shadow-card
         shrink-0
-        h-full;
+        h-full
+        max-[920px]:flex-col
+        max-[920px]:gap-9
+        max-[920px]:px-10;
 }

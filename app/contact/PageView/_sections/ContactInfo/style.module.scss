@@ -21,7 +21,16 @@
         items-center
         gap-10
         text-xl
-        uppercase;
+        uppercase
+        max-[920px]:flex-col
+        max-[920px]:gap-6
+        max-[450px]:text-base;
+}
+
+.copy_icon {
+    @apply w-8 h-8
+        max-[450px]:w-4
+        max-[450px]:h-4;
 }
 
 .contact_copy {

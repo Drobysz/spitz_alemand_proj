@@ -15,5 +15,6 @@
 
 .quote_text {
     @apply text-lg
-        text-zinc-600;
+        text-zinc-600
+        max-[920px]:text-sm;
 }

@@ -47,7 +47,7 @@ export const ContactInfo = ({
                     onClick={copyNumber}
                 >
                     <Copy 
-                        className="w-8 h-8"
+                        className={s.copy_icon}
                     />
                     +{PHONE_NUMBER}
                 </button>
