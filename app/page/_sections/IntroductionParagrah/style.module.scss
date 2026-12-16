@@ -4,7 +4,8 @@
     @apply h-[65dvh]
         flex
         justify-center
-        items-center;
+        items-center
+        max-[690px]:h-[40dvh];
 }
 
 .intro_paragraph {
@@ -12,5 +13,10 @@
         shrink-0
         text-2xl
         text-zinc-500
-        text-center;
+        text-center
+        max-[920px]:text-lg
+        max-[920px]:leading-6.5
+        max-[690px]:text-sm
+        max-[690px]:leading-4
+        max-[690px]:max-w-120;
 }

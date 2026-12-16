@@ -10,7 +10,10 @@
         relative
         flex
         place-items-center
-        place-content-center;
+        place-content-center
+        max-[670px]:max-w-100
+        max-[670px]:h-120
+        max-[410px]:h-110;
 
     &__poster {
         @apply object-cover
@@ -23,6 +26,9 @@
         @apply text-5xl
             text-white
             text-center
-            leading-16;
+            leading-16
+            max-[670px]:text-3xl
+            max-[670px]:leading-12
+            ;
     }
 }

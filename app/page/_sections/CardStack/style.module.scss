@@ -7,7 +7,8 @@
 }
 
 .titleStartContainer {
-    @apply h-[40dvh] w-full;
+    @apply h-[40dvh] w-full
+        max-[670px]:h-[25dvh];
 }
 
 .titleWrapper {
@@ -22,7 +23,10 @@
         h-dvh
         pt-20
         text-8xl
-        text-center;
+        text-center
+        max-[875px]:text-7xl
+        max-[670px]:text-5xl
+        max-[670px]:leading-12;
 }
 
 .stage {
