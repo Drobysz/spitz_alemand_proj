@@ -45,7 +45,7 @@ export const BottomBar = ({
                             className={s.bottomBar__arrow_wrapper}
                         >
                             <ArrowBigRight 
-                                className="text-white"
+                                className={s.bottomBar__arrow}
                             />
                         </span>
                     </div>
@@ -63,7 +63,7 @@ export const BottomBar = ({
                         Découvrir nos chiots
                     </h3>
 
-                    <div className="flex justify-between items-center pb-2">
+                    <div className="flex justify-between items-center pb-2 max-[640px]:pb-0">
                         <p className={cn(
                             boldonse.className,
                             s.bottomBar__paragragh
@@ -75,7 +75,7 @@ export const BottomBar = ({
                             className={s.bottomBar__arrow_wrapper}
                         >
                             <ArrowBigRight 
-                                className="text-white"
+                                className={s.bottomBar__arrow}
                             />
                         </span>
                     </div>

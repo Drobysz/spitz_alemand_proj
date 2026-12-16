@@ -16,5 +16,9 @@
     @apply text-7xl
         leading-24
         text-white
-        pb-20;
+        pb-20
+        max-[995px]:text-5xl
+        max-[995px]:leading-18
+        max-[640px]:text-3xl
+        max-[390px]:text-xl;
 }

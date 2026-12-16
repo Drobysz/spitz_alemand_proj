@@ -1,14 +1,18 @@
 @reference "tailwindcss";
 
 .tunnel {
-    @apply h-[220dvh];
+    @apply h-[220dvh]
+        max-[750px]:h-fit
+        max-[750px]:pt-5;
 }
 
 .cabin {
     @apply h-[95dvh]
         w-full
         top-[5dvh]
-        sticky;
+        sticky
+        max-[640px]:h-[80dvh]
+        max-[640px]:top-[10dvh];
     
     &__poster {
         @apply absolute

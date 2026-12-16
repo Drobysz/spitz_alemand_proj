@@ -3,18 +3,22 @@
 import { useRef } from "react";
 import s from "./style.module.scss";
 import Image from "next/image";
-import { motion, useScroll, useSpring, useTransform } from "framer-motion";
+import { motion, useMotionValue, useScroll, useSpring, useTransform } from "framer-motion";
 import {
     Title,
     BottomBar,
 } from "./_components";
 import { cn } from "@/helpers";
+import { useWindowWidth } from "@/hooks";
 
 export const Contact = ({
     className
 }: {
     className?: string;
 })=> {
+    const isMobile = !(useWindowWidth(750) as boolean);
+    const fixedProgress = useMotionValue(1);
+
     const tunnelRef = useRef<HTMLDivElement | null>(null);
     const { scrollYProgress } = useScroll({
         target: tunnelRef,
@@ -34,7 +38,7 @@ export const Contact = ({
         progress, 
         [0, 0.75], 
         [
-            initialClipPathValue,
+            isMobile ? finalClipPathValue : initialClipPathValue,
             finalClipPathValue,
         ]
     );
@@ -59,10 +63,10 @@ export const Contact = ({
                     alt=""
                 />
                 <Title 
-                    progress={progress}
+                    progress={isMobile ? fixedProgress : progress}
                 />
                 <BottomBar 
-                    progress={progress}
+                    progress={isMobile ? fixedProgress : progress}
                 />
             </motion.div>
         </section>

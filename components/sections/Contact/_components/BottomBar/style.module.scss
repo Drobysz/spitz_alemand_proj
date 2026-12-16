@@ -18,7 +18,8 @@
             grid-cols-3
             gap-1
             p-1.5
-            text-white;
+            text-white
+            max-[995px]:grid-cols-1;
     }
 
     &__inner_container {
@@ -46,7 +47,20 @@
             rounded-full;
     }
 
+    &__arrow {
+        @apply text-white
+            max-[640px]:w-3
+            max-[640px]:h-3;
+    }
+
+    &__title {
+        @apply max-[390px]:text-sm;
+    }
+
     &__paragragh {
-        @apply text-3xl;
+        @apply text-3xl
+            max-[995px]:text-xl
+            max-[640px]:text-base
+            max-[390px]:text-xs;
     }
 }
