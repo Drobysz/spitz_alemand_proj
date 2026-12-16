@@ -1,0 +1,31 @@
+@reference "tailwindcss";
+@reference "../../../../globals.css";
+
+.mobile_nav_wrapper {
+    @apply absolute
+        left-1/2
+        top-1/2
+        -translate-x-1/2
+        translate-y-7
+        min-[900px]:hidden
+        w-full
+        -z-10;
+}
+
+.mobile_nav {
+    @apply flex
+        flex-col
+        gap-1
+        px-4 py-1
+        bg-white
+        shadow-card
+        rounded-2xl;
+}
+
+.mobile_nav_el {
+    @apply py-3
+        border-t
+        border-t-zinc-300
+        text-xl!
+        w-full;
+}

@@ -2,15 +2,22 @@
 @reference "../../globals.css";
 
 .header {
-    @apply flex items-center
-        justify-between
-        px-5 py-4
+    @apply px-5 py-4
         my-2
         sticky
         top-2
-        gap-8 z-50 
+        z-50
         rounded-xl 
-        mx-auto;
+        mx-auto
+        
+        max-[660px]:py-2.5
+        max-[660px]:px-3;
+}
+
+.desktop_nav {
+    @apply flex items-center
+        justify-between
+        relative;
 }
 
 .centralize {

@@ -9,16 +9,19 @@ import { raleway_regular } from "@/fonts/fonts";
 
 export const NavElement = ({
     children,
-    href
+    href,
+    className
 }: {
     children: ReactNode,
     href: string;
+    className?: string;
 })=> {
     return (
         <UnderlinedLink
             href={href}
             colorLine="primary"
             className={cn(
+                className,
                 s.nav_el,
                 raleway_regular.className
             )}

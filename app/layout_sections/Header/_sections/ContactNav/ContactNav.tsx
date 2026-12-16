@@ -1,15 +1,26 @@
+"use client";
+
+import { useWindowWidth } from "@/hooks";
 import { NavElement } from "../../_components";
+import { OTHER_PAGES } from "../../libs";
 
-const PAGES = [
-    { href: "/documents", label: "documents" },
-    { href: "/contact", label: "contact" },
-];
+export const ContactNav = ({
+    className
+}: {
+    className?: string;
+})=> {
+    const isDesktop = useWindowWidth(900) as boolean;
+    const pages = isDesktop 
+        ? OTHER_PAGES 
+        : [OTHER_PAGES[1]];
 
-export const ContactNav = ()=> {
     return (
-        <nav aria-label="Informations">
+        <nav
+            className={className}
+            aria-label="Informations"
+        >
             <ul className="flex gap-4">
-                {PAGES.map(({href, label})=> 
+                {pages.map(({href, label})=> 
                     <NavElement
                         key={href}
                         href={href}

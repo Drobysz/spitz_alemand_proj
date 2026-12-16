@@ -9,7 +9,8 @@ import {
 import {
   LayoutOverlays,
   Header,
-  Footer
+  Footer,
+  BlurWrapper
 } from "./layout_sections";
 
 export const metadata = SEO.root();
@@ -26,9 +27,9 @@ export default function RootLayout({
           <SmoothScrollContextProvider>
             <div>
               <Header />
-              <div className="min-h-screen">
+              <BlurWrapper className="min-h-screen">
                 {children}
-              </div>
+              </BlurWrapper>
               <Footer />
               <LayoutOverlays />
             </div>

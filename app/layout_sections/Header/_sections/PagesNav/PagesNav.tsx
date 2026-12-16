@@ -1,17 +1,19 @@
 import { NavElement } from "../../_components";
 import s from "../../style.module.scss";
+import { MAIN_PAGES } from "../../libs";
 
-const PAGES = [
-    { href: "/", label: "page d'accueil" },
-    { href: "/dogs", label: "chiens" },
-    { href: "/dogs?category=Chiots", label: "chiots" },
-];
-
-export const PagesNav = ()=> {
+export const PagesNav = ({
+    className
+}: {
+    className?: string;
+})=> {
     return (
-        <nav aria-label="Navigation principale">
+        <nav
+            className={className}
+            aria-label="Navigation principale"
+        >
             <ul className={s.nav}>
-                {PAGES.map(({href, label})=> 
+                {MAIN_PAGES.map(({href, label})=> 
                     <NavElement
                         key={href}
                         href={href}

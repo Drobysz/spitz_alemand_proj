@@ -1,7 +1,7 @@
 "use client";
 
 import { ReactNode, useRef, useState } from "react";
-import { motion, useMotionValueEvent, useScroll } from "framer-motion";
+import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { cn } from "@/helpers";
 import { useWindowWidth } from "@/hooks";
 
@@ -9,9 +9,11 @@ type Direction = "down" | "up";
 
 export const HeaderWrapper = ({
     className,
+    open,
     children,
 }: {
     className: string;
+    open: boolean;
     children: ReactNode;
 })=> {
     const { scrollY } = useScroll();
@@ -36,7 +38,7 @@ export const HeaderWrapper = ({
             return;
         }
         
-        if (diff == 0) return;
+        if (diff == 0 || open) return;
 
         if (Math.sign(diff) !== Math.sign(scrollDistance.current)) {
             scrollDistance.current = 0;
@@ -54,25 +56,30 @@ export const HeaderWrapper = ({
     });
 
     return (
-        <motion.header
-            className={cn(
-                className,
-                (narrowed || !isDesktop) ? "bg-gray-300/50" : "bg-white"
-            )}
-            animate={{
-                backdropFilter: (narrowed || !isDesktop) ? "blur(15px)" : "none",
-                
-                width: (narrowed && isDesktop) ? "70%" : "100%",
-                justifyContent: "space-between",
-                y: direction === "up" ? "0%" : "-150%",
-            }}
-            transition={{
-                type: "spring",
-                stiffness: 200,
-                damping: 50,
-            }}
+        <AnimatePresence
+            initial={false}
+            mode="wait"
         >
-            {children}
-        </motion.header>
+            <motion.header
+                className={cn(
+                    className,
+                    (narrowed || !isDesktop) ? "bg-gray-300/50" : "bg-white"
+                )}
+                animate={{
+                    backdropFilter: (narrowed || !isDesktop) ? "blur(15px)" : "none",
+                    
+                    width: (narrowed && isDesktop) ? "70%" : "100%",
+                    justifyContent: "space-between",
+                    y: direction === "up" ? "0%" : "-150%",
+                }}
+                transition={{
+                    type: "spring",
+                    stiffness: 200,
+                    damping: 50,
+                }}
+            >
+                {children}
+            </motion.header>
+        </AnimatePresence>
     )
 }

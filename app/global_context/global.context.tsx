@@ -11,7 +11,10 @@ const noneNotification: AppNotification = {
 
 export const GlobalContext = createContext<GlobalContextProps>({
     notification: noneNotification,
+    isMenuWindowOpen: false,
+
     setNotification: () => {},
+    setIsMenuOpen: () => {},
 });
 
 
@@ -22,13 +25,21 @@ export const GlobalContextProvider = ({
 })=> {
     const [notification, setNotification] 
         = useState<AppNotification>(noneNotification);
+    const [isMenuWindowOpen, setIsMenuOpen] = useState(false);
 
     const value = useMemo(()=> {
         return { 
             notification,
-            setNotification
+            isMenuWindowOpen,
+
+
+            setNotification,
+            setIsMenuOpen
         }
-    }, [notification, setNotification]);
+    }, [
+        notification, isMenuWindowOpen, 
+        setNotification, setIsMenuOpen
+    ]);
 
     return (
         <GlobalContext.Provider
