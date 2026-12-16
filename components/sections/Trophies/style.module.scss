@@ -16,18 +16,34 @@
         shadow-2xl
         px-10
         py-6
-        shadow-card;
+        shadow-card
+        max-[490px]:px-6
+        max-[490px]:py-3;
 }
 
 .trophies_list {
     @apply flex
-        items-center;
+        items-center
+        max-[940px]:flex-col
+        max-[940px]:items-start;
 }
 
 .trophy_container {
     @apply flex
         px-6
-        items-center;
+        items-center
+        border-r-2 
+        border-r-zinc-400
+        max-[940px]:border-r-0
+        max-[940px]:border-b-2
+        max-[940px]:border-b-zinc-400
+        max-[940px]:px-4
+        max-[940px]:py-3;
+
+    &:last-child {
+        @apply border-r-0
+            border-b-0;
+    }
 
     &__trophy_info {
         @apply flex
@@ -36,18 +52,22 @@
     }
 
     &__dog {
-        @apply text-sm;
+        @apply text-sm
+            max-[370px]:text-[0.688rem];
     }
 
     &__competition {
         @apply text-base
             pt-1
-            text-zinc-700;
+            text-zinc-700
+            max-[370px]:text-sm
+            max-[370px]:leading-4;
     }
 
     &__subtitle {
         @apply text-base
             text-zinc-500
-            font-bold;
+            font-bold
+            max-[370px]:text-sm;
     }
 }

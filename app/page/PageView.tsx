@@ -19,7 +19,7 @@ export const HomeView = ()=> {
             <Comments />
             <PuppiesLead />
             <Trophies 
-                className="pt-30" 
+                className="pt-30 max-[550px]:py-10" 
             />
             <FAQ />
             <Contact 

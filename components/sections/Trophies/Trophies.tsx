@@ -33,12 +33,11 @@ export const Trophies = ({
                 />
 
                 <ul className={s.trophies_list}>
-                    {TROPHIES.map(({ id, dog, competition, subtitle }, idx)=>
+                    {TROPHIES.map(({ id, dog, competition, subtitle })=>
                         <li
                             key={competition}
                             className={cn(
                                 s.trophy_container,
-                                (trophiesLen - 1 > idx) && "border-r-2 border-r-zinc-400"
                             )}
                         >
                             <div className="w-8 h-8">
