@@ -6,7 +6,10 @@ type Page = PageDefinition & { pet?: Pet };
 type Image = { url: string; alt: string; width?: number; height?: number };
 
 export class SEO {
-    static origin(value = process.env.NEXT_PUBLIC_SITE_URL, required = process.env.NODE_ENV === "production") {
+    static origin(
+        value = process.env.NEXT_PUBLIC_SITE_URL,
+        required = process.env.NODE_ENV === "production" && Boolean(process.env.SITE_ENV || process.env.VERCEL_ENV),
+    ) {
         const input = value?.trim();
         if (!input && !required) return "http://localhost:3000";
         const url = input && URL.canParse(input) ? new URL(input) : null;

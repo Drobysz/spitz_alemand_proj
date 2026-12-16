@@ -30,6 +30,17 @@ test("production requires a public HTTPS origin", () => {
     }
 });
 
+test("local builds allow a missing origin while deployments require one", (t) => {
+    const { SITE_ENV, VERCEL_ENV, NEXT_PUBLIC_SITE_URL } = process.env;
+    t.after(() => Object.assign(process.env, { SITE_ENV, VERCEL_ENV, NEXT_PUBLIC_SITE_URL }));
+    Object.assign(process.env, { SITE_ENV: "", VERCEL_ENV: "", NEXT_PUBLIC_SITE_URL: "" });
+    assert.equal(SEO.root().metadataBase.origin, "http://localhost:3000");
+    assert.equal(SEO.page("home").robots.index, false);
+    assert.throws(() => SEO.origin("invalid"), /NEXT_PUBLIC_SITE_URL/);
+    process.env.VERCEL_ENV = "production";
+    assert.throws(() => SEO.root(), /NEXT_PUBLIC_SITE_URL/);
+});
+
 test("canonical paths ignore filters and cannot replace the origin", () => {
     for (const path of ["/dogs//?subcategory=M%C3%A2les&category=Chiens", "dogs#top", "/dogs?utm_source=x"]) {
         assert.equal(SEO.canonical(path), origin + "/dogs");
