@@ -9,14 +9,17 @@
 .profile_el {
     @apply grid
         grid-cols-2
+        px-1
+        gap-4
         border-t
         border-t-zinc-500
-        py-4;
+        py-4
+        max-[370px]:py-3;
 
     &__spec {
-        @apply text-2xl
-            max-[450px]:text-base
-            max-[370px]:text-xs;
+        @apply text-base
+            max-[450px]:text-sm
+            max-[370px]:text-[0.675rem];
     }
 
     &__value {

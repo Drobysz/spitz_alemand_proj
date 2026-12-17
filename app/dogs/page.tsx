@@ -12,7 +12,7 @@ export default function DogsPage({ searchParams }: PageProps<"/dogs">) {
         <main>
             <JsonLd data={SEO.graph(pages.dogs, animals)} />
             <h1 className="sr-only">Nos Spitz poméraniens et leurs chiots</h1>
-            <Suspense fallback={<p className="min-h-[80dvh] pt-5 text-center" role="status">Chargement des fiches…</p>}>
+            <Suspense fallback={<p className="min-h-[80vh] pt-5 text-center" role="status">Chargement des fiches…</p>}>
                 <PageView searchParams={searchParams} />
             </Suspense>
         </main>

@@ -1,11 +1,11 @@
 @reference "tailwindcss";
 
 .intro_paragraph_section {
-    @apply h-[65dvh]
+    @apply h-[65vh]
         flex
         justify-center
         items-center
-        max-[690px]:h-[40dvh];
+        max-[690px]:h-[40vh];
 }
 
 .intro_paragraph {

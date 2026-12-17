@@ -74,7 +74,7 @@ const FaqCard = ({
             >
                 <p className={cn(
                     raleway_regular.className,
-                    s.faq_element__desc
+                    s.faq_element__answer
                 )}>
                     {faqEl.response}
                 </p>

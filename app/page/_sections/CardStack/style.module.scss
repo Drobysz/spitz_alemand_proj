@@ -7,8 +7,8 @@
 }
 
 .titleStartContainer {
-    @apply h-[40dvh] w-full
-        max-[670px]:h-[25dvh];
+    @apply h-[40vh] w-full
+        max-[670px]:h-[35vh];
 }
 
 .titleWrapper {
@@ -20,19 +20,20 @@
 .title {
     @apply sticky
         top-0
-        h-dvh
+        h-screen
         pt-20
         text-8xl
         text-center
         max-[875px]:text-7xl
-        max-[670px]:text-5xl
-        max-[670px]:leading-12;
+        max-[670px]:text-6xl
+        max-[670px]:leading-20
+        max-[670px]:top-28;
 }
 
 .stage {
     @apply w-full
-        top-[20dvh]
-        h-[80dvh]
+        top-[20vh]
+        h-[80vh]
         flex
         sticky
         place-items-center
