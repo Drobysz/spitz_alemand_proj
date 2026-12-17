@@ -19,7 +19,7 @@ export const ContactNav = ({
             className={className}
             aria-label="Informations"
         >
-            <ul className="flex gap-4">
+            <ul className="flex gap-8">
                 {pages.map(({href, label})=> 
                     <NavElement
                         key={href}

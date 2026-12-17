@@ -68,7 +68,7 @@ export const HeaderWrapper = ({
                 animate={{
                     backdropFilter: (narrowed || !isDesktop) ? "blur(15px)" : "none",
                     
-                    width: (narrowed && isDesktop) ? "70%" : "100%",
+                    width: (narrowed && isDesktop) ? "85%" : "100%",
                     justifyContent: "space-between",
                     y: direction === "up" ? "0%" : "-150%",
                 }}

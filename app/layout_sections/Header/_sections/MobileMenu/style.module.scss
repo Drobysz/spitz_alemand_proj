@@ -6,10 +6,11 @@
         left-1/2
         top-1/2
         -translate-x-1/2
-        translate-y-7
+        translate-y-7.5
         min-[900px]:hidden
         w-full
-        -z-10;
+        -z-10
+        bg-none;
 }
 
 .mobile_nav {
@@ -18,7 +19,8 @@
         gap-1
         px-4 py-1
         bg-white
-        shadow-card
+        border
+        border-zinc-200
         rounded-2xl;
 }
 

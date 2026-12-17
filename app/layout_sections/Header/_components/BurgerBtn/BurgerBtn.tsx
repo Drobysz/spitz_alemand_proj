@@ -1,7 +1,7 @@
 "use client";
 
 import { cn } from "@/helpers";
-import { motion, Transition, Variants } from "framer-motion";
+import { motion } from "framer-motion";
 import s from "./style.module.scss";
 import { BurgerBtnProps } from "./BurgerBtn.props";
 import { transition, variants } from "./framer-values";

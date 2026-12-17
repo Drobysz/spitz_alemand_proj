@@ -4,12 +4,12 @@
 .filters_section {
     @apply flex
         gap-8
-        px-3
+        pl-10
         flex-wrap
         max-[730px]:gap-3
         max-[460px]:flex-col
         max-[460px]:gap-1.5
-        max-[460px]:pl-3;
+        max-[460px]:pl-5;
 }
 
 .title {
