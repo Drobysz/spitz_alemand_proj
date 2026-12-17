@@ -8,10 +8,13 @@ export const CentralizedProgressLoading = ()=> {
                 items-center
                 justify-center
                 h-screen
-                text-red-700
+                text-brand
             "
         >
-            <LoaderCircle className="animate-spin" role="status" aria-label="Chargement"
+            <LoaderCircle 
+                className="animate-spin" 
+                role="status" 
+                aria-label="Chargement"
                 size={30}
                 color="inherit"
             />

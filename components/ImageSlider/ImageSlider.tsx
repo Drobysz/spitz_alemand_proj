@@ -7,7 +7,6 @@ import {
     Switchers,
     CardPagination,
 } from "./_components";
-import { Lens } from "@/components/animations/Lens/Lens";
 import { useRouter } from "next/navigation";
 import { cn } from "@/helpers";
 
@@ -75,27 +74,14 @@ export const ImageSlider = ({
                     setImgIdx={setImgIdx}
                 />
             }
-            {isLarge && (
-                <Lens>
-                    <Feed
-                        images={images}
-                        imgIdx={imgIdx}
-                        setImgIdx={setImgIdx}
-                        sizes={LARGE_IMAGE_SIZES}
-                        eager
-                        goodName={goodName}
-                    />
-                </Lens>
-            )}
-            {!isLarge &&
                 <Feed
                     images={images}
                     imgIdx={imgIdx}
                     setImgIdx={setImgIdx}
-                    sizes={CARD_IMAGE_SIZES}
+                    sizes={isLarge ? LARGE_IMAGE_SIZES : CARD_IMAGE_SIZES}
+                    eager={isLarge}
                     goodName={goodName}
                 />
-            }
         </div>
     )
 }

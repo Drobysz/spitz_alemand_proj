@@ -17,7 +17,12 @@ export async function PageView({ searchParams }: Pick<PageProps<"/dogs">, "searc
 function Listing({ category, subcategory }: { category: Category; subcategory: SubCategory | null }) {
     return (
         <div className="flex justify-center pt-5">
-            <div className="max-w-300 w-full flex flex-col gap-2.5 pb-20">
+            <div 
+                className="
+                    max-w-300 w-full flex 
+                    flex-col gap-2.5 pb-20
+                "
+            >
                 <Filters category={category} subcategory={subcategory} />
                 <DogGrid category={category} subcategory={subcategory} />
             </div>
