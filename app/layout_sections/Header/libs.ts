@@ -5,6 +5,6 @@ export const MAIN_PAGES = [
 ];
 
 export const OTHER_PAGES = [
-    { href: "/documents", label: "documents" },
+    { href: "/trophies", label: "nos victoires" },
     { href: "/contact", label: "contact" },
 ];

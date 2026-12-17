@@ -1,0 +1,83 @@
+@reference "tailwindcss";
+
+.centralize_list {
+    @apply flex
+        justify-center
+        pb-13;
+}
+
+.trophy_list {
+    @apply flex
+        flex-col
+        px-8 py-5
+        w-full
+        max-w-300
+        bg-white
+        rounded-3xl
+        max-[580px]:py-3.5
+        max-[580px]:px-5.5
+        max-[420px]:px-3.5;
+}
+
+.trophy_el {
+    @apply shrink-0
+        w-full
+        px-3 py-8
+        border-t
+        border-t-zinc-600
+        flex
+        flex-col
+        gap-4
+        max-[580px]:py-5
+        max-[580px]:px-1.5;
+
+    &:first-child {
+        @apply border-t-0;
+    }
+
+    &__illustration {
+        @apply rounded-2xl
+            w-full
+            object-cover
+            min-[720px]:hidden
+            max-[580px]:h-80
+            max-[420px]:h-60;
+    }
+}
+
+.trophy_heading {
+    @apply shrink-0
+        text-4xl
+        items-center
+        grid
+        grid-cols-2
+        max-[1020px]:grid-cols-1
+        max-[1020px]:gap-4
+        max-[580px]:text-3xl
+        max-[420px]:text-2xl;
+
+    &__event {
+        @apply font-semibold;
+    }
+
+    &__info {
+        @apply grid
+            grid-cols-2
+            gap-4
+            text-2xl
+            items-center
+            max-[1020px]:flex!
+            max-[580px]:flex-col
+            max-[580px]:items-start
+            max-[580px]:gap-0
+            max-[580px]:text-xl;
+    }
+
+    &__juge {
+        @apply text-base
+            text-zinc-700
+            max-[1020px]:pt-0.5
+            max-[580px]:text-sm
+            max-[420px]:text-xs;
+    }
+}

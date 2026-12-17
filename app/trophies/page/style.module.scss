@@ -1,0 +1,11 @@
+@reference "tailwindcss";
+
+.centralized_trophy {
+    @apply flex
+        justify-center
+        items-center
+        gap-3
+        flex-col
+        py-20
+        max-[580px]:py-10;
+}

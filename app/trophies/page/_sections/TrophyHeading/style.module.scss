@@ -1,0 +1,24 @@
+@reference "tailwindcss";
+
+.heading {
+    @apply flex
+        justify-center
+        flex-col
+        gap-4
+        max-[580px]:gap-2.5;
+}
+
+.title {
+    @apply text-4xl
+        text-center
+        leading-14
+        max-[580px]:text-3xl;
+}
+
+.subtitle {
+    @apply text-xl
+        text-center
+        max-w-150
+        max-[580px]:text-lg
+        max-[420px]:text-base;
+}
