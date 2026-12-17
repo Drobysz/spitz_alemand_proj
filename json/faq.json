@@ -1,27 +1,62 @@
 [
     {
         "id": 1,
-        "question": "Quel est le caractère du Spitz poméranien?",
-        "response": "Vif, curieux et affectueux, le Spitz poméranien est un petit chien doté d’une grande personnalité. Très attaché à ses proches, il apprécie les jeux, les moments de complicité et la vie aux côtés de sa famille."
+        "question": "Vos chiens sont-ils des Spitz poméraniens de race pure ?",
+        "response": "Oui, notre élevage est spécialisé dans le Spitz nain, également appelé Loulou de Poméranie. Tous les chiens présentés dans notre élevage sont inscrits au Livre des origines français (LOF)."
     },
     {
         "id": 2,
-        "question": "Le Spitz nain peut-il vivre en appartement?",
-        "response": "Oui, sa petite taille lui permet de s’adapter à la vie en appartement. Il a néanmoins besoin de promenades quotidiennes, de stimulation et d’une éducation adaptée, notamment pour apprendre à maîtriser ses aboiements."
+        "question": "Que signifie l’inscription au LOF et peut-on connaître les parents d’un chiot ?",
+        "response": "Le Livre des origines français (LOF) permet de retracer la généalogie d’un chien et d’attester son appartenance à une race. Les fiches de nos chiens indiquent leur père et leur mère, ce qui vous permet de découvrir les lignées de notre élevage. Vous pouvez également nous demander des renseignements sur les parents du chiot qui vous intéresse."
     },
     {
         "id": 3,
-        "question": "Comment entretenir son pelage?",
-        "response": "Le Spitz poméranien possède un double pelage qui nécessite un brossage régulier, particulièrement pendant les périodes de mue. Un entretien adapté permet de préserver la beauté de sa fourrure et la santé de sa peau."
+        "question": "Vos chiots sont-ils inscrits au LOF ?",
+        "response": "Nos chiens sont inscrits au LOF. Lors de votre prise de contact, nous vous précisons le statut d’inscription du chiot qui vous intéresse ainsi que les justificatifs disponibles."
     },
     {
         "id": 4,
-        "question": "Quel est le prix d’un Spitz poméranien?",
-        "response": "Le prix d’un chiot peut varier selon ses origines et les caractéristiques de la portée. Nous vous invitons à nous contacter pour connaître nos tarifs et les conditions d’acquisition de nos chiots."
+        "question": "Vos chiens sont-ils identifiés par puce électronique ?",
+        "response": "Oui, les chiens présentés sur notre site disposent d’un numéro d’identification par puce électronique. Cette identification permet de rattacher chaque animal à son dossier individuel. Pour un chiot, les informations d’identification sont précisées avant son départ."
     },
     {
         "id": 5,
-        "question": "Comment accueillir un chiot de notre élevage?",
-        "response": "La première étape consiste à découvrir nos chiots et à nous contacter pour échanger autour de votre projet. L’arrivée d’un chiot se prépare avec réflexion, dans le respect de ses besoins et des formalités liées à son acquisition."
+        "question": "Vos chiens sont-ils confirmés au LOF ?",
+        "response": "La majorité des chiens présentés sur notre site ont obtenu la confirmation. Cet examen permet de vérifier la conformité du chien au standard de sa race. Le statut de confirmation est indiqué sur sa fiche lorsqu’il est renseigné."
+    },
+    {
+        "id": 6,
+        "question": "Vos chiens disposent-ils de tests ADN ?",
+        "response": "Plusieurs de nos chiens disposent d’informations relatives à un test ADN. Les résultats et la nature des analyses peuvent être précisés sur demande. Un test d’identification génétique ne constitue pas à lui seul un dépistage des maladies héréditaires."
+    },
+    {
+        "id": 7,
+        "question": "Quels documents sont remis avec un chiot ?",
+        "response": "Avant l’acquisition, nous vous précisons les documents d’identification, les justificatifs relatifs à ses origines et les documents vétérinaires disponibles, ainsi que les formalités nécessaires à son départ."
+    },
+    {
+        "id": 8,
+        "question": "Quels examens de santé sont réalisés sur les parents ?",
+        "response": "Les examens peuvent varier selon les chiens. Nous vous invitons à nous contacter pour connaître les contrôles réalisés sur les parents du chiot et les résultats disponibles."
+    },
+    {
+        "id": 9,
+        "question": "Pourquoi le prix d’un Spitz poméranien peut-il être élevé ?",
+        "response": "Le prix d’un chiot de race peut refléter le travail de sélection, le suivi des origines, les soins vétérinaires et le temps consacré à son élevage. Nous vous invitons à échanger avec nous pour connaître le tarif de chaque chiot et ce qu’il comprend."
+    },
+    {
+        "id": 10,
+        "question": "Comment savoir si un chiot est disponible ?",
+        "response": "Consultez la rubrique consacrée à nos chiots et contactez-nous pour confirmer les disponibilités actuelles. Nous pourrons également vous renseigner sur les prochaines portées si elles sont prévues."
+    },
+    {
+        "id": 11,
+        "question": "Comment réserver un chiot de votre élevage ?",
+        "response": "Contactez-nous pour échanger au sujet du chiot qui vous intéresse, de votre projet d’accueil et des modalités de réservation. Les conditions vous seront précisées avant tout engagement."
+    },
+    {
+        "id": 12,
+        "question": "Puis-je rencontrer les chiens avant d’acquérir un chiot ?",
+        "response": "Nous vous invitons à prendre contact avec notre élevage pour connaître les possibilités de rencontre avec le chiot et ses parents, ainsi que les modalités d’une éventuelle visite."
     }
 ]
