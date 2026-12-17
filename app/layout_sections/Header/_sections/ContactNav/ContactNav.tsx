@@ -9,7 +9,7 @@ export const ContactNav = ({
 }: {
     className?: string;
 })=> {
-    const isDesktop = useWindowWidth(900) as boolean;
+    const isDesktop = useWindowWidth(850) as boolean;
     const pages = isDesktop 
         ? OTHER_PAGES 
         : [OTHER_PAGES[1]];

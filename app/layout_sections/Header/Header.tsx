@@ -31,12 +31,12 @@ export const Header = ()=> {
         >
             <div className={s.desktop_nav}>
                 <BurgerBtn
-                    className="min-[900px]:hidden"
+                    className="min-[850px]:hidden"
                     open={isMenuWindowOpen}
                     onClick={handleClick}
                 />
                 <PagesNav 
-                    className="max-[900px]:hidden"
+                    className="max-[850px]:hidden"
                 />
                 <SpitzLogo 
                     className={s.centralize}
