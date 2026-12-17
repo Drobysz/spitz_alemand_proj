@@ -6,6 +6,7 @@ import { cn } from "@/helpers";
 import { boldonse, raleway_regular } from "@/fonts/fonts";
 import Link from "next/link";
 import button from "@/components/buttons/DefaultBtn/style.module.scss";
+import { LinkBtn } from "@/components";
 
 export const PuppiesLead = ()=> {
     return (
@@ -24,12 +25,12 @@ export const PuppiesLead = ()=> {
                             Et si votre plus belle rencontre était encore à venir ?
                         </h2>
 
-                        <Link
-                            className={cn("w-fit", button.default_btn, raleway_regular.className)}
+                        <LinkBtn
+                            className={cn("w-fit", raleway_regular.className)}
                             href="/dogs?category=Chiots"
                         >
                             Voir les chiots
-                        </Link>
+                        </LinkBtn>
                     </div>
                 </div>
             </GlidingImageBackground>

@@ -9,7 +9,10 @@
         bg-gray-500/30
         backdrop-blur-sm
         text-white
-        active:scale-96;
+        active:scale-96
+        max-[560px]:text-[0.625rem]
+        max-[560px]:py-2
+        max-[560px]:px-4;
 
     &:hover {
         @apply bg-brand

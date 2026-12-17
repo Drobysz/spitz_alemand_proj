@@ -1,18 +1,18 @@
-import { DetailedHTMLProps, HTMLAttributes } from "react"
+import { ComponentProps } from "react"
 import s from "./style.module.scss";
 import { cn } from "@/helpers";
 import { raleway_regular } from "@/fonts/fonts";
+import Link from "next/link";
 
-interface DefaultBtnProps extends DetailedHTMLProps<HTMLAttributes<HTMLButtonElement>, HTMLButtonElement> {
-    className?: string;
-};
+type LinkBtnProps = ComponentProps<typeof Link>;
 
-export const DefaultBtn = ({
+export const LinkBtn = ({
     className,
+    children,
     ...props
-}: DefaultBtnProps)=> {
+}: LinkBtnProps)=> {
     return (
-        <button
+        <Link
             {...props}
             className={cn(
                 className,
@@ -20,7 +20,7 @@ export const DefaultBtn = ({
                 raleway_regular.className
             )}
         >
-
-        </button>
+            {children}
+        </Link>
     )
 }

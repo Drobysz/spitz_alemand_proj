@@ -1,0 +1,21 @@
+.frame {
+    position: fixed;
+    inset: 0 auto auto 0;
+    z-index: 100;
+    pointer-events: none;
+    width: min(360px, 60vw, 52vh);
+    height: auto;
+    transform: translate(-50%, -50%) scale(.92);
+    opacity: 0;
+    transition: opacity 160ms ease, transform 240ms cubic-bezier(.22, 1, .36, 1);
+
+    &[data-visible="true"] {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+        transform: translate(-50%, -50%);
+    }
+}
