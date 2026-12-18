@@ -2,6 +2,7 @@
 
 .tunnel {
     @apply h-[220vh]
+        max-[850px]:h-[220svh]
         max-[750px]:h-fit
         max-[750px]:pt-5;
 }
@@ -11,8 +12,10 @@
         w-full
         top-[5vh]
         sticky
-        max-[640px]:h-[80vh]
-        max-[640px]:top-[10vh];
+        max-[850px]:h-[95svh]
+        max-[850px]:top-[5svh]
+        max-[640px]:h-[80svh]
+        max-[640px]:top-[10svh];
     
     &__poster {
         @apply absolute

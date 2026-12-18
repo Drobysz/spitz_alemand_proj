@@ -3,12 +3,13 @@
 .tunnel {
     @apply relative
         px-3;
-    min-height: calc(var(--cards) * 100vh + 5vh);
+    min-height: calc(var(--cards) * 100svh + 5svh);
 }
 
 .titleStartContainer {
     @apply h-[40vh] w-full
-        max-[670px]:h-[35vh];
+        max-[850px]:h-[40svh]
+        max-[670px]:h-[35svh];
 }
 
 .titleWrapper {
@@ -21,6 +22,7 @@
     @apply sticky
         top-0
         h-screen
+        max-[850px]:h-svh
         pt-20
         text-8xl
         text-center
@@ -34,6 +36,8 @@
     @apply w-full
         top-[20vh]
         h-[80vh]
+        max-[850px]:top-[20svh]
+        max-[850px]:h-[80svh]
         flex
         sticky
         place-items-center
@@ -41,6 +45,12 @@
 }
 
 @media (min-width: 621px) {
+    .tunnel {
+        min-height: calc(var(--cards) * 100svh + 35svh);
+    }
+}
+
+@media (min-width: 850px) {
     .tunnel {
         min-height: calc(var(--cards) * 100vh + 35vh);
     }
