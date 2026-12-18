@@ -51,7 +51,7 @@ export const RightImages = ({
                 sizes="24vw"
                 fetchPriority="low"
                 style={{ x: leftXTwo, y: bottomY }}
-                className="h-80 max-[920px]:h-50 object-cover rounded-2xl"
+                className="h-80 max-[920px]:h-50 max-[520px]:h-30 object-cover rounded-2xl"
             />
         </div>
     )

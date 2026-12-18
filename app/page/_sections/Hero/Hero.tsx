@@ -10,9 +10,12 @@ import {
     HeroOverlays,
 } from "./_components";
 import { useStableScrollProgress, useWindowWidth } from "@/hooks";
+import {
+    getFrameWidthValue
+} from "./helpers";
 
 export const Hero = ()=> {
-    const isDesktop = useWindowWidth(920) as boolean;
+    const viewportWidth = useWindowWidth() as number;
     const tunnelRef = useRef<HTMLDivElement | null>(null);
     const scrollYProgress = useStableScrollProgress({ target: tunnelRef });
 
@@ -31,7 +34,7 @@ export const Hero = ()=> {
     const videoHeight = useTransform(
         progress, 
         [0, 1], 
-        ["100%", isDesktop ? "70%" : "45%"]
+        ["100%", getFrameWidthValue(viewportWidth)]
     );
 
     return (
