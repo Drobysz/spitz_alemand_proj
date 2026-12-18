@@ -21,6 +21,7 @@ function Listing({ category, subcategory }: { category: Category; subcategory: S
                 className="
                     max-w-300 w-full flex 
                     flex-col gap-2.5 pb-20
+                    max-[460px]:gap-1
                 "
             >
                 <Filters category={category} subcategory={subcategory} />

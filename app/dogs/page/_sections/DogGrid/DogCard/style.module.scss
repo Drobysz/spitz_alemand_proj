@@ -30,7 +30,8 @@
     &__info_container {
         @apply flex
             flex-col
-            gap-1; 
+            gap-1
+            pl-1.5; 
     }
 
     &__name {

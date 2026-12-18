@@ -7,9 +7,9 @@
         pl-10
         flex-wrap
         max-[730px]:gap-3
-        max-[460px]:flex-col
-        max-[460px]:gap-1.5
-        max-[460px]:pl-5;
+        max-[520px]:flex-col
+        max-[520px]:gap-1.5
+        max-[520px]:pl-5;
 }
 
 .title {
@@ -31,8 +31,7 @@
     @apply cursor-pointer
         rounded-full
         px-2 py-1
-        max-[730px]:text-xs
-        max-[460px]:text-[0.625rem];
+        max-[730px]:text-sm;
 
     &:hover {
         @apply text-brand;
