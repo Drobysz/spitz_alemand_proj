@@ -23,6 +23,8 @@ export const ScrollToTopBtn = () => {
     return (
         <button
             type="button"
+            aria-label="Retour en haut de page"
+            disabled={!isVisible}
             className={cn(
                 s.scrollTopBtn,
                 !isVisible && "opacity-0 pointer-events-none"

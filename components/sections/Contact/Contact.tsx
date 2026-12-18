@@ -3,13 +3,13 @@
 import { useRef } from "react";
 import s from "./style.module.scss";
 import Image from "next/image";
-import { motion, useMotionValue, useScroll, useSpring, useTransform } from "framer-motion";
+import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import {
     Title,
     BottomBar,
 } from "./_components";
 import { cn } from "@/helpers";
-import { useWindowWidth } from "@/hooks";
+import { useStableScrollProgress, useWindowWidth } from "@/hooks";
 
 export const Contact = ({
     className
@@ -20,10 +20,7 @@ export const Contact = ({
     const fixedProgress = useMotionValue(1);
 
     const tunnelRef = useRef<HTMLDivElement | null>(null);
-    const { scrollYProgress } = useScroll({
-        target: tunnelRef,
-        offset: ['start start', 'end end']
-    });
+    const scrollYProgress = useStableScrollProgress({ target: tunnelRef });
 
     const initialClipPathValue = "inset(10.33% 33.33% 10.33% 33.33% round 24px)";
     const finalClipPathValue = "inset(0% 0% 0% 0% round 24px)";

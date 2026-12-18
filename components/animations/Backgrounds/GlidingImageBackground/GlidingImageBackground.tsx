@@ -1,8 +1,9 @@
 "use client";
 
 import { cn } from "@/helpers";
+import { useStableScrollProgress } from "@/hooks";
 import Image from "next/image";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useTransform } from "framer-motion";
 import { useRef } from "react";
 import s from "./style.module.scss";
 import { GlidingImageBackgroundProps } from "./GlidingImageBackground.interface";
@@ -17,7 +18,7 @@ export const GlidingImageBackground = ({
     ...props
 }: GlidingImageBackgroundProps)=> {
     const containerRef = useRef<HTMLDivElement | null>(null);
-    const { scrollYProgress } = useScroll({
+    const scrollYProgress = useStableScrollProgress({
         target: containerRef,
         offset: ["start end", "end 10%"]
     });

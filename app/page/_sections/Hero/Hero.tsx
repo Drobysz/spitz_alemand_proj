@@ -1,6 +1,6 @@
 "use client";
 
-import { useScroll, useTransform, motion, useSpring } from "framer-motion";
+import { useTransform, motion, useSpring } from "framer-motion";
 import { useRef } from "react";
 import s from "./style.module.scss";
 import {
@@ -9,15 +9,12 @@ import {
     VideoPlayer,
     HeroOverlays,
 } from "./_components";
-import { useWindowWidth } from "@/hooks";
+import { useStableScrollProgress, useWindowWidth } from "@/hooks";
 
 export const Hero = ()=> {
     const isDesktop = useWindowWidth(920) as boolean;
     const tunnelRef = useRef<HTMLDivElement | null>(null);
-    const { scrollYProgress } = useScroll({
-        target: tunnelRef,
-        offset: ['start start', 'end end']
-    });
+    const scrollYProgress = useStableScrollProgress({ target: tunnelRef });
 
     const progress = useSpring(scrollYProgress, {
         stiffness: 120,

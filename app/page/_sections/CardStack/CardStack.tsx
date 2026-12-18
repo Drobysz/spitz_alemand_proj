@@ -3,17 +3,15 @@
 import { CSSProperties, useRef } from "react";
 import s from "./style.module.scss";
 import { cards } from './libs';
-import { useScroll, useSpring } from "framer-motion";
+import { useSpring } from "framer-motion";
 import Card from "./Card/Card";
 import { cn } from "@/helpers";
+import { useStableScrollProgress } from "@/hooks";
 import { boldonse } from "@/fonts/fonts";
 
 export const CardStack = ()=> {
     const tunnelRef = useRef<HTMLDivElement | null>(null);
-    const { scrollYProgress } = useScroll({
-        target: tunnelRef,
-        offset: ["start start", "end end"]
-    });
+    const scrollYProgress = useStableScrollProgress({ target: tunnelRef });
     const progress = useSpring(scrollYProgress, {
         stiffness: 120,
         damping: 30,

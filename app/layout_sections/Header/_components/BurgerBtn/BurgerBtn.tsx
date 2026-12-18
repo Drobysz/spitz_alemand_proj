@@ -15,6 +15,8 @@ export const BurgerBtn = ({
     return (
         <button 
             {...props}
+            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+            aria-expanded={open}
             className={cn(
                 className,
                 s.burger_btn
