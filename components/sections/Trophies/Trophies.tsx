@@ -22,12 +22,12 @@ export const Trophies = ({
                     s.title,
                     boldonse.className
                 )}>
-                    On gange souvent
+                    Nous gagnons souvent
                 </h2>
                 <TrophyList />
                 <LinkBtn
                     className={cn(
-                        "bg-zinc-700! hover:bg-brand!",
+                        "bg-zinc-700! hover:bg-brand! max-[940px]:w-full text-center",
                         raleway_regular.className
                     )}
                     href="/trophies"

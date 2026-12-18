@@ -39,7 +39,10 @@ export const ParamsCard = ({
             />
             <div className="flex justify-center">
                 <LinkBtn
-                    className={raleway_regular.className}
+                    className={cn(
+                        "bg-zinc-700! hover:bg-brand! w-full text-center",
+                        raleway_regular.className
+                    )}
                     href={`https://wa.me/${business.phone}`}
                     target="_blank"
                 >
