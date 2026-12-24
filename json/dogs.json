@@ -286,40 +286,6 @@
                 "https://delafortunedemagie.chiens-de-france.com/media_cdf/photos/chiens/2026_02/202609271635396ab929bbb3504.jpg"
             ],
             "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1454536"
-        },
-        {
-            "id": 1454533,
-            "name": "Vera Flower De La Fortune De Magie",
-            "breed": "Spitz allemand",
-            "sex": "female",
-            "birthDate": "2024-04-17",
-            "color": "orange",
-            "microchip": "250269611261401",
-            "lofRegistered": true,
-            "registrationNumber": "LOF 5 SPIT. 67198",
-            "rating": "1 - Confirmé",
-            "dnaTested": true,
-            "father": "Tommy De La Fortune De Magie",
-            "mother": "Margo queen De La Fortune De Magie",
-            "images": [],
-            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1454533"
-        },
-        {
-            "id": 1454532,
-            "name": "Victoria Flamme De La Fortune De Magie",
-            "breed": "Spitz allemand",
-            "sex": "female",
-            "birthDate": "2024-04-17",
-            "color": "orange",
-            "microchip": "250269611261709",
-            "lofRegistered": true,
-            "registrationNumber": "LOF 5 SPIT. 67197",
-            "rating": "1 - Confirmé",
-            "dnaTested": true,
-            "father": "Tommy De La Fortune De Magie",
-            "mother": "Margo queen De La Fortune De Magie",
-            "images": [],
-            "sourceUrl": "https://delafortunedemagie.chiens-de-france.com/spitz-allemand/chien/1454532"
         }
     ]
 }
