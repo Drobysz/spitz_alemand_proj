@@ -1,7 +1,8 @@
 import {
     Raleway,
-    Montenegrin_Gothic_One,
-    Boldonse
+    Boldonse,
+    Tiny5_Duo,
+    BBH_Bartle,
 } from "next/font/google";
 
 import localFont from 'next/font/local';
@@ -11,15 +12,16 @@ export const raleway_regular = Raleway({
     weight: "400"
 });
 
-export const boldonse = Boldonse({
-    adjustFontFallback: false,
-    subsets: ["latin"],
-    weight: "400"
+export const bbh = BBH_Bartle({
+    weight: "400",
 });
 
-export const montenegrin_gothic_one = Montenegrin_Gothic_One({
+export const tiny5_duo = Tiny5_Duo({
+    subsets: ["latin"],
+});
+
+export const boldonse = Boldonse({
     adjustFontFallback: false,
-    preload: false,
     subsets: ["latin"],
     weight: "400"
 });

@@ -3,22 +3,18 @@
 
 .filters_section {
     @apply flex
-        gap-8
+        gap-4
         pl-10
         flex-wrap
+        justify-center
         max-[730px]:gap-3
-        max-[520px]:flex-col
         max-[520px]:gap-1.5
-        max-[520px]:pl-5;
-}
-
-.title {
-    @apply text-2xl
-        max-[730px]:text-lg;
+        max-[520px]:pl-0;
 }
 
 .filter {
-    @apply flex
+    @apply relative
+        flex
         gap-2
         items-center
         w-fit
@@ -31,16 +27,17 @@
     @apply cursor-pointer
         rounded-full
         px-2 py-1
-        max-[730px]:text-sm;
+        z-10
+        max-[730px]:text-sm
+        max-[380px]:text-[0.625rem]
+        max-[330px]:text-[0.55rem];
 
     &:hover {
         @apply text-brand;
     }
 
     &__accented {
-        @apply text-brand 
-            bg-brand/30 
-            pointer-events-none;
+        @apply text-brand;
     }
 
     transition: color 0.2s ease-out;;
