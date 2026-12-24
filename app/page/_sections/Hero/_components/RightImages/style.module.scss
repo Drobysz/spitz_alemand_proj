@@ -5,11 +5,25 @@
         flex
         flex-col
         gap-2
-        top-30
-        max-[920px]:top-60
-        max-[520px]:top-57
-        max-[380px]:top-40;
+        top-30;
 
     width: 24%;
     height: 72%;
+
+    @media (width <= 920px) {
+        @apply grid grid-cols-1;
+
+        top: 20%;
+        height: 40%;
+        grid-template-rows: 4fr 5fr;
+
+        img {
+            @apply h-full min-h-0 w-full;
+        }
+    }
+
+    @media (width <= 520px) {
+        top: 36.5%;
+        height: 25%;
+    }
 }
