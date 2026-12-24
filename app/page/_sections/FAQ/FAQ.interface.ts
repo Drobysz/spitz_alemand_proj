@@ -7,6 +7,6 @@ export type FaqElement = {
 export interface FaqCardInterface {
     faqEl: FaqElement;
     faqId: number;
-    questionId: number;
+    questionId: number | null;
     handleClick: (id: number)=> void;
 };

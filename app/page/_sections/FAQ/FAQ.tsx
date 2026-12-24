@@ -16,7 +16,7 @@ const FaqCard = ({
     handleClick,
 }: FaqCardInterface)=> {
     const [hover, setHover] = useState(false);
-    const isChosen = faqId + 1 === questionId;
+    const isChosen = faqId === questionId;
 
     return (
         <li
@@ -26,41 +26,46 @@ const FaqCard = ({
             )}
             onMouseEnter={()=> setHover(true)}
             onMouseLeave={()=> setHover(false)}
+            onClick={() => handleClick(faqId)}
         >
-            <h3>
                 <button
+                    className="shrink-0 w-full"
                     type="button"
-                    className={cn(s.faq_element__upper_part, "w-full text-left")}
                     aria-expanded={isChosen}
                     aria-controls={`answer-${faqId}`}
-                    onClick={() => handleClick(isChosen ? 0 : faqId + 1)}
                 >
-                    <span className={cn(
-                        boldonse.className,
-                        s.faq_element__enum_tag,
-                    )}>
-                        {faqId + 1}
-                    </span>
-                    <span className={s.faq_element__title_arrow_space}>
-                        <motion.span className={cn(
+                    <h3
+                        className={cn(
+                            s.faq_element__upper_part, 
+                            "w-full text-left"
+                        )}
+                    >
+                        <span className={cn(
                             boldonse.className,
-                            s.faq_element__title,
-                            { ["scale-103"]: hover && !isChosen }
+                            s.faq_element__enum_tag,
                         )}>
-                            {faqEl.question}
-                        </motion.span>
-
-                        <span className={s.faq_element__arrow_wrap}>
-                            <X
-                                className={cn(
-                                    s.faq_element__arrow,
-                                    (hover || isChosen) ? "rotate-0" : "rotate-45"
-                                )}
-                            />
+                            {faqId + 1}
                         </span>
-                    </span>
+                        <span className={s.faq_element__title_arrow_space}>
+                            <motion.span className={cn(
+                                boldonse.className,
+                                s.faq_element__title,
+                                { ["scale-103"]: hover && !isChosen }
+                            )}>
+                                {faqEl.question}
+                            </motion.span>
+
+                            <span className={s.faq_element__arrow_wrap}>
+                                <X
+                                    className={cn(
+                                        s.faq_element__arrow,
+                                        (hover || isChosen) ? "rotate-0" : "rotate-45"
+                                    )}
+                                />
+                            </span>
+                        </span>
+                    </h3>
                 </button>
-            </h3>
             <motion.div
                 id={`answer-${faqId}`}
                 aria-hidden={!isChosen}
@@ -84,8 +89,10 @@ const FaqCard = ({
 }
 
 export const FAQ = ()=> {
-    const [questionId, setQuestionId] = useState(1);
-    const handleClick = (id: number)=> setQuestionId(id);
+    const [questionId, setQuestionId] = useState<number | null>(0);
+    const handleClick = (id: number)=> {
+        setQuestionId(prev => prev === id ? null : id);
+    };
 
     return (
         <section
