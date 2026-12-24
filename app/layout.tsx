@@ -27,7 +27,7 @@ export default function RootLayout({
           <SmoothScrollContextProvider>
             <div>
               <Header />
-              <BlurWrapper className="min-h-screen">
+              <BlurWrapper className="min-h-svh">
                 {children}
               </BlurWrapper>
               <Footer />

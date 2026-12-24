@@ -9,6 +9,7 @@ main,
 body {
   scrollbar-width: none;
   -ms-overflow-style: none;
+  overflow-anchor: none;
 }
 
 /* Cursor customisation */
