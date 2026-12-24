@@ -20,7 +20,7 @@ export const BlurWrapper = ({
     ...props
 }: BWInterface)=> {
     const { isMenuWindowOpen } = useContext(GlobalContext);
-    const isDesktop = useWindowWidth(900) as boolean;
+    const isDesktop = useWindowWidth(850) as boolean;
 
     return (
         <div 

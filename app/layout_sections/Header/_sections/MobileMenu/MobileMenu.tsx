@@ -1,9 +1,22 @@
-import { MAIN_PAGES, OTHER_PAGES } from "../../libs";
+"use client";
+
+import { 
+    MAIN_PAGES, 
+    OTHER_PAGES,
+    LOWER_BAR_LINKS,
+    ARTICLES,
+} from "../../libs";
 import s from "./style.module.scss";
 import { NavElement } from "../../_components";
 import { motion } from "framer-motion"; 
 import { cn } from "@/helpers";
 import { Dispatch, SetStateAction } from "react";
+import { UnderlinedLink } from "@/components/animations/UnderlinedLink/UnderlinedLink";
+import { boldonse } from "@/fonts/fonts";
+import { ViewReveal } from "@/components/animations/ViewReveal/ViewReveal";
+import Image from "next/image";
+import Link from "next/link";
+import { SplitByRowsText } from "@/components/animations/Texts/SplitByRowsText/SplitByRowsText";
 
 export const MobileMenu = ({
     setOpen
@@ -32,23 +45,88 @@ export const MobileMenu = ({
                 ease: [0.22, 1, 0.36, 1]
             }}
         >
-            <ul 
+            <div
                 className={s.mobile_nav}
                 onClick={handleClick}
             >
-                {pages.map(({href, label}, idx)=>
-                    <NavElement
-                        key={href}
-                        href={href}
-                        className={cn(
-                            s.mobile_nav_el,
-                            idx === 0 && "border-t-0!"
-                        )}
+                <ul 
+                    className={s.upper_nav_bar}
+                >
+                    {pages.map(({href, label}, idx)=>
+                        <NavElement
+                            key={href}
+                            href={href}
+                            className={cn(
+                                s.mobile_nav_el,
+                                boldonse.className,
+                                idx === 0 && "border-t-0!"
+                            )}
+                        >
+                            <SplitByRowsText
+                                tag="span"
+                                once={false}
+                            >
+                                {label}
+                            </SplitByRowsText>
+                        </NavElement>
+                    )}
+                </ul>
+
+                <div className="flex flex-col gap-4">
+                    <ul
+                        className={s.lower_nav_bar}
                     >
-                        {label}
-                    </NavElement>
-                )}
-            </ul>
+                        {LOWER_BAR_LINKS.map(({ href, label, blank })=>
+                            <UnderlinedLink
+                                key={href}
+                                href={href}
+                                blank={blank}
+                                colorLine="dark"
+                            >
+                                {label}
+                            </UnderlinedLink>
+                        )}
+                    </ul>
+
+                    <div
+                        className={s.article_list}
+                    >
+                        {ARTICLES.map(article =>
+                            <Link
+                                key={article.href}
+                                href={article.href}
+                                target="_blank"
+                            >
+                                <ViewReveal
+                                    className={s.article_frame}
+                                    animationType="disclosure"
+                                    once={false}
+                                >
+                                    <Image
+                                        className="object-cover h-full w-full"
+
+                                        src={article.img}
+                                        alt={article.label}
+
+                                        width={400}
+                                        height={100}
+                                    />
+
+                                    <span
+                                        className={s.article_frame__title}
+                                    >
+                                        {article.label}
+                                    </span>
+
+                                    <div 
+                                        className={s.article_frame__bottom_shadow}
+                                    />
+                                </ViewReveal>
+                            </Link>
+                        )}
+                    </div>
+                </div>
+            </div>
         </motion.nav>
     )
 }
