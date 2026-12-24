@@ -13,6 +13,7 @@ import { useContext } from "react";
 import { AnimatePresence } from "framer-motion";
 import { cn } from "@/helpers";
 import { GlobalContext } from "@/app/global_context/global.context";
+import Link from "next/link";
 
 export const Header = ()=> {
     const { isMenuWindowOpen, setIsMenuOpen } = useContext(GlobalContext);
@@ -38,9 +39,12 @@ export const Header = ()=> {
                 <PagesNav 
                     className="max-[850px]:hidden"
                 />
-                <SpitzLogo 
+                <Link
+                    href="/"
                     className={s.centralize}
-                />
+                >
+                    <SpitzLogo />
+                </Link>
                 <ContactNav />
             </div>
 
