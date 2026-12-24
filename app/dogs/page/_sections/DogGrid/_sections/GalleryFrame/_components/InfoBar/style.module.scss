@@ -1,0 +1,69 @@
+@reference "tailwindcss";
+
+.card_info_container {
+    @apply flex 
+        justify-between
+        items-center
+        gap-4
+        w-full
+        px-2;
+
+    &__title {
+        @apply text-sm
+            max-[470px]:text-base;
+    }
+
+    &__date {
+        @apply text-lg
+            max-[470px]:text-xl;
+    }
+}
+
+.arrow_wrap {
+    @apply bg-gray-300
+        h-15 min-w-15
+        text-zinc-500
+        rounded-md
+        overflow-hidden
+        relative
+        before:absolute
+        before:inset-0 before:z-10
+        before:transition-transform
+        before:bg-zinc-300
+        hover:before:translate-x-0
+        before:duration-400
+        max-[470px]:h-13
+        max-[470px]:min-w-13
+        max-[340px]:h-11
+        max-[340px]:min-w-11;
+
+    &__left {
+        @apply before:translate-x-full;
+    }
+
+    &__right {
+        @apply before:-translate-x-full;
+    }
+
+    div {
+        @apply absolute
+            inset-0
+            z-20 
+            w-full h-full
+            flex 
+            justify-center
+            items-center;
+        
+        svg {
+            @apply origin-center
+                max-[470px]:w-5
+                max-[470px]:h-5;
+        }
+        transition: scale 0.3s ease-out;
+    }
+
+    &:hover div {
+        @apply scale-120;
+    }
+}
+
