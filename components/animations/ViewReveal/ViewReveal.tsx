@@ -25,7 +25,7 @@ export const ViewReveal = ({
 		},
 
 		"disclosure": {
-			duration: 1.3,
+			duration: 0.5,
 			ease: [0.33, 1, 0.68, 1]
 		},
 
@@ -60,11 +60,11 @@ export const ViewReveal = ({
 
 		"disclosure": {
 			"initial": {
-				clipPath: "inset(48% 48% 48% 48% round 24px)"
+				clipPath: "inset(48% 48% 48% 48% round 12px)"
 			},
 
 			"appear": {
-				clipPath: "inset(0% 0% 0% 0% round 24px)",
+				clipPath: "inset(0% 0% 0% 0% round 12px)",
 			}
 		},
 	}
