@@ -21,7 +21,7 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body
-        className="bg-gray-200 px-3"
+        className="bg-gray-200 px-3 max-[450px]:px-2"
       >
         <GlobalContextProvider>
           <SmoothScrollContextProvider>
