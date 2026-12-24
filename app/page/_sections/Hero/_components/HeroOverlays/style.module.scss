@@ -23,14 +23,19 @@
     &__title {
         @apply text-7xl
             leading-27
+            gap-6
             max-[870px]:text-6xl
             max-[870px]:leading-20
+            max-[870px]:gap-4
             max-[540px]:text-5xl
             max-[540px]:leading-16
+            max-[540px]:gap-2.5
             max-[450px]:text-4xl
             max-[450px]:leading-12
+            max-[450px]:gap-1.5
             max-[365px]:text-3xl
-            max-[365px]:leading-10;
+            max-[365px]:leading-10
+            max-[365px]:gap-1;
     }
 
     &__upper_subtitle {
