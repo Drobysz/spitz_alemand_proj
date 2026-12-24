@@ -17,6 +17,7 @@ import { ViewReveal } from "@/components/animations/ViewReveal/ViewReveal";
 import Image from "next/image";
 import Link from "next/link";
 import { SplitByRowsText } from "@/components/animations/Texts/SplitByRowsText/SplitByRowsText";
+import { RaisingText } from "@/components/animations/Texts/RaisingText/RaisingText";
 
 export const MobileMenu = ({
     setOpen
@@ -64,7 +65,7 @@ export const MobileMenu = ({
                         >
                             <SplitByRowsText
                                 tag="span"
-                                once={false}
+                                once={true}
                             >
                                 {label}
                             </SplitByRowsText>
@@ -83,7 +84,13 @@ export const MobileMenu = ({
                                 blank={blank}
                                 colorLine="dark"
                             >
-                                {label}
+                                <RaisingText
+                                    className="gap-1"
+                                    as="span"
+                                    once={true}
+                                >
+                                    {label}
+                                </RaisingText>
                             </UnderlinedLink>
                         )}
                     </ul>

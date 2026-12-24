@@ -26,7 +26,8 @@ export const ViewReveal = ({
 
 		"disclosure": {
 			duration: 0.5,
-			ease: [0.33, 1, 0.68, 1]
+			ease: [0.33, 1, 0.68, 1],
+			delay: 0.5,
 		},
 
 		"up_down_disclosure": {
