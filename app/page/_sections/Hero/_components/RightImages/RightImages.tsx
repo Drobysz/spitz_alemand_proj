@@ -40,7 +40,7 @@ export const RightImages = ({
                 sizes="24vw"
                 fetchPriority="low"
                 style={{ x: leftXOne, y: topY }}
-                className="h-40 max-[920px]:h-33 object-cover rounded-2xl"
+                className="h-40 max-[920px]:h-33 max-[520px]:h-20 object-cover rounded-2xl"
             />
 
             <MotionImage
@@ -51,7 +51,7 @@ export const RightImages = ({
                 sizes="24vw"
                 fetchPriority="low"
                 style={{ x: leftXTwo, y: bottomY }}
-                className="h-80 max-[920px]:h-50 max-[520px]:h-30 object-cover rounded-2xl"
+                className="h-80 max-[920px]:h-50 max-[520px]:h-25 object-cover rounded-2xl"
             />
         </div>
     )
