@@ -1,7 +1,7 @@
 "use client";
 
 import { Tag } from "../types";
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { animate, motion, stagger, useInView } from "framer-motion";
 import SplitType from "split-type";
 
@@ -36,7 +36,7 @@ export const SplitByRowsText = ({
         amount: 0.3
     })
 
-    useEffect(()=> {
+    useLayoutEffect(()=> {
         if (!parentRef.current) return;
         const element = parentRef.current;
 
@@ -55,6 +55,7 @@ export const SplitByRowsText = ({
                 wrapper.style.overflow = "hidden";
                 line.style.transformOrigin = "left bottom";
                 line.style.overflow = "hidden";
+                line.style.transform = "translateY(100%) rotate(35deg)";
                 
                 line.parentNode?.insertBefore(wrapper, line);
                 wrapper.appendChild(line);
@@ -96,12 +97,11 @@ export const SplitByRowsText = ({
         const controls = animate(
             linesRef.current,
             {
-
-                y: ["80%", "0%"],
-                rotate: [35, 0]
+                y: "0%",
+                rotate: 0,
             },
             {
-                duration: 0.7,
+                duration: 0.5,
                 delay: stagger(0.12),
                 ease: [0.16, 1, 0.3, 1],
             }
