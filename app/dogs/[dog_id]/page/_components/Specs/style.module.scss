@@ -15,6 +15,10 @@
         border-t-zinc-500
         py-4
         max-[370px]:py-3;
+    
+    &:last-child {
+        @apply pb-0;
+    }
 
     &__spec {
         @apply text-base
