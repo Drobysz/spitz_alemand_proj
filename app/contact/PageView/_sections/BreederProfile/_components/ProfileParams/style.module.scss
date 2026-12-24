@@ -4,12 +4,15 @@
     @apply flex
         justify-center
         gap-3
-        flex-col;
+        flex-col
+        max-[920px]:flex-row
+        max-[500px]:flex-col;
 }
 
 .param_el {
     @apply flex
-        flex-col;
+        flex-col
+        gap-1;
 
     &__value {
         @apply flex 
@@ -29,6 +32,10 @@
             shrink-0
             text-zinc-400
             bg-zinc-400
-            h-px;
+            h-px
+            max-[920px]:h-full
+            max-[920px]:w-px
+            max-[500px]:h-px
+            max-[500px]:w-full;
     }
 }

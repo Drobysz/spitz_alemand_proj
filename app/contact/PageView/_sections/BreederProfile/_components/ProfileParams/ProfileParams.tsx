@@ -43,7 +43,7 @@ export const ProfileParams = ()=> {
                     </div>
 
                     {(paramsLen - 1 > idx) && 
-                        <hr 
+                        <div 
                             className={s.param_el__line}
                         />
                     }

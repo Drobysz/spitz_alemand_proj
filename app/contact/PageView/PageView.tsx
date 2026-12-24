@@ -10,7 +10,7 @@ export const ContactView = ()=> {
         <div>
             <h1 className="sr-only">Contacter l’élevage De la Fortune de Magie</h1>
             <BreederProfile />
-            <ContactInfo 
+            <ContactInfo
                 className="pt-5"
             />
             <Trophies 
