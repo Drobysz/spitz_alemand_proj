@@ -4,8 +4,13 @@ import { useRef } from "react";
 import Image from "next/image";
 import { useInView, useReducedMotion } from "framer-motion";
 import s from "./style.module.scss";
+import { cn } from "@/helpers";
 
-export const Thropy = () => {
+export const Thropy = ({
+    className
+}: {
+    className?: string;
+}) => {
     const ref = useRef<HTMLImageElement>(null);
     const inView = useInView(ref, { once: true, amount: 0.35 });
     const reducedMotion = useReducedMotion();
@@ -14,7 +19,10 @@ export const Thropy = () => {
     return (
         <Image
             ref={ref}
-            className={s.trophy}
+            className={cn(
+                className,
+                s.trophy,
+            )}
             src={canAnimate ? "/trophy-spin.webp" : "/trophy.webp"}
             onPointerEnter={({ currentTarget, pointerType }) => {
                 if (!canAnimate || pointerType === "touch") return;

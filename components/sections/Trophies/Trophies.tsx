@@ -17,7 +17,9 @@ export const Trophies = ({
         )}>
             <h2 className="sr-only">Résultats en expositions canines</h2>
             <div className={s.trophies_centralized}>
-                <Thropy />
+                <Thropy 
+                    className="max-[940px]:max-w-50"
+                />
                 <h2 className={cn(
                     s.title,
                     boldonse.className
