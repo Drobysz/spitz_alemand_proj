@@ -3,15 +3,11 @@
 
 .default_btn {
     @apply rounded-full
-        px-8 py-3
-        text-sm
         uppercase
-        bg-gray-500/30
         backdrop-blur-sm
         text-white
         active:scale-96
-        max-[560px]:text-xs
-        max-[560px]:px-5;
+        text-center;
 
     &:hover {
         @apply bg-brand

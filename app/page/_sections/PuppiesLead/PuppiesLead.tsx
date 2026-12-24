@@ -26,8 +26,19 @@ export const PuppiesLead = ()=> {
                         </h2>
 
                         <LinkBtn
-                            className={cn("w-fit", raleway_regular.className)}
+                            className="max-[760px]:hidden"
                             href="/dogs?category=Chiots"
+                            color="light"
+                            size="md"
+                        >
+                            Voir les chiots
+                        </LinkBtn>
+
+                        <LinkBtn
+                            className="min-[760px]:hidden"
+                            href="/dogs?category=Chiots"
+                            color="light"
+                            size="sm"
                         >
                             Voir les chiots
                         </LinkBtn>

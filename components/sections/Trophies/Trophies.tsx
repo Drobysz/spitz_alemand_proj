@@ -1,3 +1,5 @@
+"use client";
+
 import s from "./style.module.scss";
 import { cn } from "@/helpers";
 import { TrophyList } from "./_components/TrophyList";
@@ -28,10 +30,18 @@ export const Trophies = ({
                 </h2>
                 <TrophyList />
                 <LinkBtn
-                    className={cn(
-                        "bg-zinc-700! hover:bg-brand! max-[940px]:w-full text-center",
-                        raleway_regular.className
-                    )}
+                    className={"max-[940px]:hidden"}
+                    size="lg"
+                    color="dark"
+                    href="/trophies"
+                >
+                    Voir plus
+                </LinkBtn>
+
+                <LinkBtn
+                    className={"w-full min-[940px]:hidden"}
+                    size="md"
+                    color="dark"
                     href="/trophies"
                 >
                     Voir plus
