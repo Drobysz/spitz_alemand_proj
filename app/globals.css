@@ -9,6 +9,9 @@ main,
 body {
   scrollbar-width: none;
   -ms-overflow-style: none;
+}
+
+body {
   overflow-anchor: none;
 }
 
@@ -31,6 +34,21 @@ input[type="submit"],
 html.is-switcher-hovered,
 html.is-switcher-hovered * {
   cursor: var(--cursor-pointer) !important;
+}
+
+@media (width <= 850px) {
+    html,
+    body {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .scroll_container {
+        height: 100%;
+        overflow-y: auto;
+        overscroll-behavior-y: contain;
+        scrollbar-width: none;
+    }
 }
 
 @theme{

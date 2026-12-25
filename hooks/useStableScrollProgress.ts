@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore, type RefObject } from "react";
 import { useScroll } from "framer-motion";
+import { useScrollContainer } from "./useScrollContainer";
 
 type Options = {
     target: RefObject<HTMLElement | null>;
@@ -60,8 +61,10 @@ export function useStableScrollProgress({
     target,
     offset = ["start start", "end end"],
 }: Options) {
+    const container = useScrollContainer();
     const viewport = useSyncExternalStore(subscribe, getHeight, getServerHeight);
     const { scrollYProgress } = useScroll({
+        container,
         target,
         offset: viewport === null
             ? offset

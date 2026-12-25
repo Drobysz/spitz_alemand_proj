@@ -25,7 +25,10 @@ export default function RootLayout({
       >
         <GlobalContextProvider>
           <SmoothScrollContextProvider>
-            <div>
+            <div 
+              className="scroll_container"
+              data-scroll-container
+            >
               <Header />
               <BlurWrapper className="min-h-svh">
                 {children}
