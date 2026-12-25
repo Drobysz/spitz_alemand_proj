@@ -25,7 +25,7 @@ export const GlidingImageBackground = ({
     const translateY = useTransform(
         scrollYProgress,
         [0, 1],
-        ["-20%", "10%"],
+        ["-10%", "10%"],
     );
 
     const scale = useTransform(
