@@ -1,19 +1,17 @@
 "use client";
 
 import { Tag } from "../types";
-import { useEffect, useLayoutEffect, useRef } from "react";
-import { animate, motion, stagger, useInView } from "framer-motion";
+import { useLayoutEffect, useRef } from "react";
+import { animate, motion, stagger } from "framer-motion";
 import SplitType from "split-type";
 
 export const SplitByRowsText = ({
     tag,
     children,
-    once=true,
     className,
 }: {
     tag: Tag;
     children: string;
-    once?: boolean;
     className?: string;
 })=> {
     const motionTags = {
@@ -29,12 +27,6 @@ export const SplitByRowsText = ({
 
     const MotionTag = motionTags[tag];
     const parentRef = useRef<HTMLSpanElement | null>(null);
-    const linesRef = useRef<HTMLElement[]>([]);
-
-    const isInView = useInView(parentRef, {
-        once: once,
-        amount: 0.3
-    })
 
     useLayoutEffect(()=> {
         if (!parentRef.current) return;
@@ -55,15 +47,28 @@ export const SplitByRowsText = ({
                 wrapper.style.overflow = "hidden";
                 line.style.transformOrigin = "left bottom";
                 line.style.overflow = "hidden";
-                line.style.transform = "translateY(100%) rotate(35deg)";
-                
+
                 line.parentNode?.insertBefore(wrapper, line);
                 wrapper.appendChild(line);
             });
-            linesRef.current = split.lines ?? [];
+            return split.lines ?? [];
         }
 
-        rebuild();
+        const lines = rebuild();
+        const controls = lines.length ? animate(
+            lines,
+            {
+                transform: [
+                    "translateY(100%) rotate(35deg)",
+                    "translateY(0%) rotate(0deg)",
+                ],
+            },
+            {
+                duration: 0.5,
+                delay: stagger(0.12),
+                ease: [0.16, 1, 0.3, 1],
+            }
+        ) : null;
 
         const observer = new ResizeObserver(([entry]) => {
             const width = entry.contentRect.width;
@@ -83,6 +88,7 @@ export const SplitByRowsText = ({
         observer.observe(element);
 
         return ()=> {
+            controls?.stop();
             observer.disconnect();
             if (frameId !== null) {
                 cancelAnimationFrame(frameId);
@@ -91,33 +97,13 @@ export const SplitByRowsText = ({
         }
     }, [children])
 
-    useEffect(()=> {
-        if (!isInView || !linesRef.current.length) return;
-
-        const controls = animate(
-            linesRef.current,
-            {
-                y: "0%",
-                rotate: 0,
-            },
-            {
-                duration: 0.5,
-                delay: stagger(0.12),
-                ease: [0.16, 1, 0.3, 1],
-            }
-        );
-
-        return ()=> {
-            controls.stop();
-        }
-    }, [isInView])
-
     return (
         <MotionTag
             className={className}
         >
             <span
                 ref={parentRef}
+                className="block"
             >
                 {children}
             </span>

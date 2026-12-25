@@ -63,10 +63,7 @@ export const MobileMenu = ({
                                 idx === 0 && "border-t-0!"
                             )}
                         >
-                            <SplitByRowsText
-                                tag="span"
-                                once={true}
-                            >
+                            <SplitByRowsText tag="span">
                                 {label}
                             </SplitByRowsText>
                         </NavElement>
